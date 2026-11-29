@@ -1,0 +1,4 @@
+#sheet v1
+A1 = "plainWWWWWWWWWWWWWWWWWW"
+A4 = "say 3 = n"
+A3 = LENA3 < LEN(A1)

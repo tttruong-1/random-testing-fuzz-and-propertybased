@@ -1,0 +1,4 @@
+#sheet v1
+C3 = MIN(C3:C4)
+# a comment
+

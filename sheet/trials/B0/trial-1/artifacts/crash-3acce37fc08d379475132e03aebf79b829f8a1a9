@@ -1,0 +1,5 @@
+#sheet v1
+A1 = 1
+B1 =4
+C1 =+SB1UM(1)
+C2 = MAX(E1:B0, 0)

@@ -1,0 +1,4 @@
+#sheet v1
+# Ranges may cover undefined cells.
+A1 = AVER1
+# Ran(D0:D5, 4)

@@ -1,0 +1,6 @@
+#sheet v1
+A1 = +1234.5678
+B1 = ROU = ROUND(A1, 2)
+BND(A1, 2)
+B2 = ROUND(A1 2)
+B2B3 = ROUN*( = ROU5)

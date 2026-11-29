@@ -1,0 +1,3 @@
+#sheet v1
+# may cover undefined cells.A1 < A¤ERN(D1:A1)
+A3 = SUM(D1:D5,COUNT5, 4)

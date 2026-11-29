@@ -1,0 +1,5 @@
+#sheet v1
+B1 = MAX(B4:B3) <= -AVERAGE(D1:A3, D1:D3)
+
+# a comment
+

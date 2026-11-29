@@ -1,0 +1,4 @@
+#sheet v1
+
+A2 = 3
+R2  = SUM(R3:B2)

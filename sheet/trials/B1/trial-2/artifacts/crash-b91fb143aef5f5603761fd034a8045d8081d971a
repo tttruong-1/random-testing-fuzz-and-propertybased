@@ -1,0 +1,5 @@
+#sheet v1
+# Ramges may cover qnd(A2) =
+A4 = FALSE1
+A1 = 7
+B1 = IF(A2 >5, 4)

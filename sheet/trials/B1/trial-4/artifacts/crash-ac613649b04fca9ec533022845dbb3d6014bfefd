@@ -1,0 +1,2 @@
+#sheet v1
+A1 = MAX(A1:BSUM1, 9)

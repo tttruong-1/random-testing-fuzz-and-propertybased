@@ -1,0 +1,3 @@
+#sheet v1
+# Rasgen may cover undefined cells.A6 = AVERAGE(DTRUE0:D5)
+A4 = MIN(SULF5, 4)

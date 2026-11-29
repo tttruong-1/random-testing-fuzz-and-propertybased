@@ -1,0 +1,6 @@
+#sheet v1
+A1 = "apple"
+A2 = 2 - A1 == "#sheetapple"
+B3 = LE v1
+A1N(A2) >= 6
+ = "tab\

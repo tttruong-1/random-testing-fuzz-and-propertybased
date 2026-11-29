@@ -1,0 +1,5 @@
+#sheet v1
+A1 = 1
+A2 = "two"
+AB1 = +OUNT(AB06:I3)
+B2 = COUNT(5- "x", 6)

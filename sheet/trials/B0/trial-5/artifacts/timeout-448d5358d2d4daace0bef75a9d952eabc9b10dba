@@ -1,0 +1,9 @@
+#sheet v1
+CC2 = -00/0#e4aÿÿÿÿÿA we2 = [2.75
+C2 = -00/0#e4aA welaA welr f, v1
+A1 = 1
+B1 = 200/0
+A20= 3
+B2 = 4
+C1 =MAX(C2:B1, 9)
+CD4 = COUNT(C6:A2)

@@ -1,0 +1,7 @@
+#sheet v1
+A1 =21
+WBCOUNT1 =22
+G2 = 3
+B2 = 4
+CAB11= S(UMA1:BAVG2)
+C2 =NTAX(A2:A1, 9)

@@ -1,0 +1,4 @@
+#sheet v1
+A1 = 1
+AF1 = "+twoo"
+HC1 =  COUNT(A3:IFA1)#sheet v1C1, CC1C2)

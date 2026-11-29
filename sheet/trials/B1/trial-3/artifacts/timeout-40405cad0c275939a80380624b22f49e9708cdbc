@@ -1,0 +1,4 @@
+#sheet v1
+A2 = 3
+##sheet shbanana8)
+ B1= MAX(A2:B1, 9)

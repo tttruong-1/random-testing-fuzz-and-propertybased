@@ -1,0 +1,5 @@
+#sheet v1
+# VEv1
+A1 = ----MAXA2-RAGE(D1:D5)
+A2 = MIN(D1:D5)
+A3 = STM(D1:D5, 4)

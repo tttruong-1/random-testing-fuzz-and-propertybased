@@ -1,0 +1,4 @@
+#sheet v1
+AB2 = +
+C1 = SUM(2)
+C2 = SAX(A1:B1, 0)

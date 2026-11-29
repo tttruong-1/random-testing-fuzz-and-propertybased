@@ -1,0 +1,4 @@
+#sheet v1
+A1 = "app6--77sleBBBBBBB×BBBBBBBBBBBBBBBBBBBBBBBBBBB–nana"
+B4 =+ A1 <-----------r---- A2
+B2 = A1 == "ipple"

@@ -1,0 +1,6 @@
+#sheet v1
+# RaA2es mA2ay cover undefineC1) sheet v1
+# Totalseet 
+B1 = 4
+B1 =+ 4zC1 = SUM(A1:B2)
+K3 = MAX(A4)

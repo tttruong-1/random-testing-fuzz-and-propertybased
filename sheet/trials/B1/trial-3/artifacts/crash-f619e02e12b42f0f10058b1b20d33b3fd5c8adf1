@@ -1,0 +1,4 @@
+#sheet v1
+A1  =- A1 <+A1 
+B=2 A1 == " apple"
+B2 = 6

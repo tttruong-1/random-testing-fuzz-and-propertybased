@@ -1,0 +1,3 @@
+#sheet v1
+A1 = +1BE UR
+= COUNT(A5:A3)#s

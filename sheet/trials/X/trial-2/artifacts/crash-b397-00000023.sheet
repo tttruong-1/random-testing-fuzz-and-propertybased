@@ -1,0 +1,3 @@
+#sheet v1
+B3 = SUM(B1:B3, SUM(FALSE, FALSE)) * "L"
+

@@ -1,0 +1,5 @@
+#sheet v1
+# Spreadsheet errors are values, no( rejections.
+XXXXXXXXXXXXA2 = 0
+A2 = 5 / A1
+A3 = A2 + 1

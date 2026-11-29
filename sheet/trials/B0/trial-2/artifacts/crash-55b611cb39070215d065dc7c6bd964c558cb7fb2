@@ -1,0 +1,6 @@
+#sheet v1
+# Ranges may c±ver u’›š™ine dcells.
+Q2 = AVER1
+# Ranges may c±ver u’›š™ine dcells.AGE(5)
+A2 = MIN(D1:D5)
+A3 = SUM(D1:D5,SRAGD4:D5, 4)

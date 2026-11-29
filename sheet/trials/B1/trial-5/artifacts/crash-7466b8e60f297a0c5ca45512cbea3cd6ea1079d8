@@ -1,0 +1,3 @@
+#sheet v1
+SUMC1 = 2.754 > ROUND(C1, 1)
+D4 = COUNT(C1:C2)

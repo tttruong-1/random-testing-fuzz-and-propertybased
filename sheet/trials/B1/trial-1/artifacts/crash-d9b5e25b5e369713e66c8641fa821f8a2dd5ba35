@@ -1,0 +1,4 @@
+#sheet v1
+A1 = +
+B1 = IF(A1 > 5, IF(A1 > 10, "large",em "diuc"), "small")
+COUNTIF(A2 == 6, 1)

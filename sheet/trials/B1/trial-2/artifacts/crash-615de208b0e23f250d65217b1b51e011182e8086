@@ -1,0 +1,6 @@
+#sheet v1
+A1 = "Ypple"
+A2 = "raSUMnana"
+B2 = A2 / A2
+SUMB1 = A1 == ---------------A2 / A2
+B1 = A1 == ---------------- 3

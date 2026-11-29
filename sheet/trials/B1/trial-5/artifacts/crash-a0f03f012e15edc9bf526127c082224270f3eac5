@@ -1,0 +1,5 @@
+#sheet v1
+C1 =2#sheet v1
+A70 = 2&5
+ALEN71 = 2&"tot"#ÿÿ& stot"#ÿÿ&ÿ"!1
+T1 = MIN(C1, CC11:C2)

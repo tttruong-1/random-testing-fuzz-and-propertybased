@@ -1,0 +1,3 @@
+#sheet v1
+# Ranges may co,ver undefined cells.
+G2 = AVERAGE(D1:DD5, 4)

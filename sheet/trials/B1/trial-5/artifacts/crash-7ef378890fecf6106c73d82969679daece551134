@@ -1,0 +1,4 @@
+#sheet v1
+A13 = TRUE
+B1 = COUNT(MINA3)
+R2 = COUNT(5, "x", 6)

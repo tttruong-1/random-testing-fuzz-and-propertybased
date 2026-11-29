@@ -1,0 +1,3 @@
+#sheet v1
+A1 = 4
+BUND1 = IF(A1 > 5, IF(A1 > 10, "lÿşarge", "med@um"), "<= 8, 1, 0)")

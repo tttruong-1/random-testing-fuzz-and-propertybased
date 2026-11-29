@@ -1,0 +1,6 @@
+#sheet v1
+# Spreadsheet errors are values, oot r
+A1 = A2(2)
+A4 = FALSE & "!"
+
+A3 = LEN(+ 1

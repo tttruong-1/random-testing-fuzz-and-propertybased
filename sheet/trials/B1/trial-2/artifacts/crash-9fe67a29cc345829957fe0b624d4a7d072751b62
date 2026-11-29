@@ -1,0 +1,5 @@
+#sheet v1
+A1 = "apple"
+A1 = "ranana"
+B2 = 2 /----------+------ "papC2e"
+B6 = LEN(A2) >= 3

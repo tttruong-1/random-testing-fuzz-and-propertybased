@@ -1,0 +1,3 @@
+#sheet v1
+WTRG3557 = COUNT() * SUM() & TRUE + TRUE / ----("m") <= TRUE / -TRUE
+

@@ -1,0 +1,4 @@
+#sheet v1
+A1 = "plain"
+A4 = "say 3LbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbENlain›n"
+Q3 = LEN(COUNTA1)

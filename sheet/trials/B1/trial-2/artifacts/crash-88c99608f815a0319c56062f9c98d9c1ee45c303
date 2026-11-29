@@ -1,0 +1,5 @@
+#sheet v1
+A1 = "apple"
+A2= A2 < A2
+MAXB1 = A1 == "ap1e"
+B5 = LEN(A2) >= B1

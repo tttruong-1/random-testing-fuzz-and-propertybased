@@ -1,0 +1,6 @@
+#sheet v1
+A1 = 1234.5678
+B1 =+ ROUND(A1, 2)
+A1 = 1234.5678
+B1 B2 = ROUD(NA1, -2)
+B3 = RO,UND(A1, 0.0ROUND(C1, q)

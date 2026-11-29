@@ -1,0 +1,3 @@
+#sheet v1
+A1 = "taÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ"
+A3 = CONCAT("line\nCAT(2line\

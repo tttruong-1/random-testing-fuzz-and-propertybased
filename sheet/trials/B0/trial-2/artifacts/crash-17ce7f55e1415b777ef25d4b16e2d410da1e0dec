@@ -1,0 +1,3 @@
+#sheet v1
+A1 = 7
+B1 =NIFIF5#sI IF(A1 > 10, "laA1 == 7, 1, 0)

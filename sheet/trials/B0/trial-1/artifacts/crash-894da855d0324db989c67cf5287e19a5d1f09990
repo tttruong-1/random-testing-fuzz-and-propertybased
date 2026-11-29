@@ -1,0 +1,5 @@
+#sheet v1
+A1 = 1
+VB1 = 2#2)
+G2 = SUM(2)
+CXXXXXX6 = MAX(E1:B1, 0)

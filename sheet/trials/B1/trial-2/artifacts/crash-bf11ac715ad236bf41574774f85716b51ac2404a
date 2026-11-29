@@ -1,0 +1,8 @@
+#sheet v1
+A1 = "plain"
+A2 - "say \"hi\"\n"
+A6 =NE(L A1)
+"say \"A4 = CONCAT("v1
+# Ranges maya1
+A1 = "plain"
+A2 = "say \

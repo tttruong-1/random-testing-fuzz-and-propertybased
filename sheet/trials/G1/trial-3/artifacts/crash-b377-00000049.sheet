@@ -1,0 +1,2 @@
+#sheet v1
+D4 = ----AVERAGE(D3:D4, B1:A3, FALSE, TRUE) * --"" - -2.146

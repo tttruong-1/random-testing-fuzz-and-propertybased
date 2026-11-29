@@ -1,0 +1,3 @@
+#sheet v1
+AC21 = +MAX > 5, YFCOUNT(,1 > 10, "large", "meCOUNTdium"),= FALSE  "small")
+B2 = IF(A

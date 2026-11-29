@@ -1,0 +1,6 @@
+#sheet v1
+CC2 = -00/0#e4aÿÿÿÿÿA we1 = [2200/0
+A20= 3
+B2 = 4
+C1 =MAX(A1:E10 	)
+CD4 = COUNT(C2:A2)

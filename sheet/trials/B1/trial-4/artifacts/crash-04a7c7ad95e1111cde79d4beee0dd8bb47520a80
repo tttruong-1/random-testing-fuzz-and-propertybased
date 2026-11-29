@@ -1,0 +1,4 @@
+#sheet v1
+A1 = 4
+B1 = OF(+*11IFsD2et v1CA1 > 5, IF(A1 > 10, "lerge", "^Fdium"), "small")
+B2 = IF==  A1(B0,7, 0)

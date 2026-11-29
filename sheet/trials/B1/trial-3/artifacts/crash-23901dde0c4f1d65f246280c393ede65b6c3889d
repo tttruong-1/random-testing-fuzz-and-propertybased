@@ -1,0 +1,6 @@
+#sheet v1
+A1 = 7
+#sheet v1
+A1 =+7
+B2 = IF(AJ11)
++ = 2

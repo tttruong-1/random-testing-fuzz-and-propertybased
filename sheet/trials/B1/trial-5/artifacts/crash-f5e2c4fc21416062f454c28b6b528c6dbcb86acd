@@ -1,0 +1,5 @@
+#sheet v1
+C1 = 2.75e1
+ =MAX(C1:C2)#D1 =MAX(C1:C2)#sA2 = "say \"hi\"\n"
+A3 = LEN(A1)
+A4 = "say \""a"hOU\

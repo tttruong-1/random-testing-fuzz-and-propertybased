@@ -1,0 +1,4 @@
+#sheet v1
+A1 = 17<774
+IFC1 = SUM(AMIN2)
+C1 = MAX(A1:B1, 9)

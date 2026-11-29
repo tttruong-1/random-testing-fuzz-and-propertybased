@@ -1,0 +1,6 @@
+#sheet v1
+
+A3 = 3
+B1 = S1
+# R1:A3)
+BTRUE2 = AVERAGE(A2:A3, 10)

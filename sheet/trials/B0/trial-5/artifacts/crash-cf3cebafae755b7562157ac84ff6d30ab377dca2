@@ -1,0 +1,4 @@
+#sheet v1
+C1 =++++++++++q++++++ 2.75AX(A1:C2)
+W1 = ROUND(C1,:C2)
+W = COUNT(H1:H2)

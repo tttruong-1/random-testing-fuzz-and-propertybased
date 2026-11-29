@@ -1,0 +1,5 @@
+#sheet v1
+A1 =FALSE & "!"
+
+A3 = LC2(A2)
+AMIN4 = FALSE & "! "

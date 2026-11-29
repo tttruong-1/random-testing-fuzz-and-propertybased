@@ -1,0 +1,6 @@
+#sheet v1
+A1 = 16
+K1 = 2
+ABB1 = 3
+BA1= 4
+C1 = MAX(A1:BSUM1, 9)

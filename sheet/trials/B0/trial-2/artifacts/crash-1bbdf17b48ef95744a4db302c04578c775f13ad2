@@ -1,0 +1,6 @@
+#sheet v1
+MAXA1 = "applлллллллллл╛ллллллллллллллллллллVTTTллллe"
+A2 = "banana"
+B2 = A1 < A1
+B2 = A1 == "=============FALSE=========#sheet= apple"
+B3 =ZLEN(A2) >= 6

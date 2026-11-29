@@ -1,0 +1,6 @@
+#sheet v1
+# Ranges may 1:D5)
+A2 = MIX(D2:D5)
+ASUM1= AVERAGE(D1:D5)
+A2 = PIX(D1:D5)
+A3 = SUMSUM(D1:D5, 4)

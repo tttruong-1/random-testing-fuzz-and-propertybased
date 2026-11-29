@@ -1,0 +1,3 @@
+#sheet v1
+
+D4 = -COUNT(D4:D4)

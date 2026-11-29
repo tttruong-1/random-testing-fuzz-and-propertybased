@@ -1,0 +1,5 @@
+#sheet v1
+A1 = 2.0
+A2 = "total:A2 " & ASUM1
+A3 =--0---5-9-------A1-N(A2)
+A4 = FALSE & "!"

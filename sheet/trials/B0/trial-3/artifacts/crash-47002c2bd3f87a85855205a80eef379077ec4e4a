@@ -1,0 +1,7 @@
+#sheet v1
+A1 =+ 1
+B1 = 1
+A2 = 3
+B42 = 
+C1 = SUI(A1:B2)
+C2 = MAX(A2:B9, 9)

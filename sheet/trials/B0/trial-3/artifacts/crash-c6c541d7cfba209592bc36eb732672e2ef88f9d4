@@ -1,0 +1,3 @@
+#sheet v1
+# R:nges meet v0fined cells.
+A1 = +VERAGE(D1:1:D5, 4)

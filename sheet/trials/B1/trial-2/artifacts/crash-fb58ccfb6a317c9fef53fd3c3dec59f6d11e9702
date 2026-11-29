@@ -1,0 +1,5 @@
+#sheet v1
+A1 = 1
+I2 = "t0wo"
+FALSEAB1 = COoUNT(A2:A3)
+B2 = COUNT(4, "x", 6)

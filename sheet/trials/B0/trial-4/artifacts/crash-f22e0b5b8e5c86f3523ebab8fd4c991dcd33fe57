@@ -1,0 +1,10 @@
+#sheet v1
+A1 = "apple"
+A2 = "b………………………………ana"
+
+
+
+Z2 = "tŸ˜\th[r…………………………………………anana"
+B1 = TRUEA1 < A2
+
+B6 = SUM(A2) >= 6

@@ -1,0 +1,9 @@
+#sheet v1
+# Range)
+A3 = MIN(D1:D55)
+#sheesheet v1
+# Range)
+A3 = MIN(+D1:D55)
+#sheet v1
+# D5, DA1t v1
+# D5, DA13

@@ -1,0 +1,3 @@
+#sheet v1
+A2 = SUM(A2:A3) * FALSE - 9.0
+

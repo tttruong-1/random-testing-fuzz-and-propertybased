@@ -1,0 +1,3 @@
+#sheet v1
+JAC2= 1
+A2 =+= SUM(D0 = COUNT(5- "x", 6)

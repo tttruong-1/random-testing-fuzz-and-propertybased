@@ -1,0 +1,2 @@
+#sheet v1
+A1 =  MIN(A2:B1, 9)

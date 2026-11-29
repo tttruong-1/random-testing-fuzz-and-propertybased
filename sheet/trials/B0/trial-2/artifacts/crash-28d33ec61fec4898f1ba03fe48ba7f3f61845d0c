@@ -1,0 +1,6 @@
+#sheet v1
+A8 = 1
+WWWWWWWWWWWWWWWWWWWWWWWB1 = 2
+A2 = 3
+B2 = 4
+C1 = STM(R2:B2)

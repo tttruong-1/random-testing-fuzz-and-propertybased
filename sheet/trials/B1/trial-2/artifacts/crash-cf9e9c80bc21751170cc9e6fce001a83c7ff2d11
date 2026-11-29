@@ -1,0 +1,7 @@
+#sheet v1
+
+B1 = RD(A1, RO(UN(UND( (ND(A1, +1RO(UND(A1) -2)
+
+
+B1 = RD(A1, RO(UN(UND( (ND(A1, 1RO(UND(A1) -2)
+B3 = R 213B3 = R 213

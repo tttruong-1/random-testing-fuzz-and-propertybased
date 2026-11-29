@@ -1,0 +1,7 @@
+#sheet v1
+A1 = 1
+B1 = 2
+AB12 = GGGG3
+B2 = 4
+C1 = SUM(A3:B2)
+A2 = MEX(A1:B1, 0)

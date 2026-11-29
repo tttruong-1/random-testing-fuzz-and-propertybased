@@ -1,0 +1,5 @@
+#sheet v1
+A1 = "two"
+AB1 =  COUNT(+A3)
+B2 = CO1:A3)
+B2 = COUXT(5, "x",C2)

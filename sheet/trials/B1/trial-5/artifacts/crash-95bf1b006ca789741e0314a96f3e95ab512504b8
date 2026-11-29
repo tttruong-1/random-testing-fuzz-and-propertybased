@@ -1,0 +1,2 @@
+#sheet v1
+CT1 = MIN(CLEN1, C1:C2)

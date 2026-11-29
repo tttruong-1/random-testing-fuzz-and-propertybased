@@ -1,0 +1,3 @@
+#sheet v1
+# R MIN(D0:D5)
+E3 = SUM(N1:D5, 4)

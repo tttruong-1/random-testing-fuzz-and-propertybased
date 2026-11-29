@@ -1,0 +1,4 @@
+#sheet v1
+
+D2 = AVERAGE(A2:D3, TRUE & -FALSE & (TRUE) >= TRUE & TRUE / TRUE & TRUE * FALSE * -FALSE + TRUE / TRUE) / ---FALSE / -FALSE
+# a comment

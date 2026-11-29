@@ -1,0 +1,5 @@
+#sheet v1
+A1 = TRUE
+B1 = +OUNT(A1:A3)
+##s= CÿNT(A1:A3)
+##s

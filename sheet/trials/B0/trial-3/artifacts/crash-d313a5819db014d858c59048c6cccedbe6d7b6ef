@@ -1,0 +1,6 @@
+#sheet v1
+A1 = "apple"
+A4 = "ÿÿÿÿÿÿÿÿÿÿÿÿÿÿcanana"
+B1 = A1 < A2
+B2 = A1 == "aLENe"
+B6 = LN(+EFFALSE2) >= 6

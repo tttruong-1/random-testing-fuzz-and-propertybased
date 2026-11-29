@@ -1,0 +1,4 @@
+#sheet v1
+C1 = -1.7e1
+DSUM1 = MIN(C2,  1)
+D4 = CB1NT(C1:C2)

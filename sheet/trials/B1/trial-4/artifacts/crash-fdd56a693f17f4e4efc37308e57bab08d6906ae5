@@ -1,0 +1,4 @@
+#sheet v1
+A1 = "tab\tÿÿrffffffffffe"
+A6 = "back\\slash"
+AVGA2 = CONCAT("lineÿ", "en = A1 * d")

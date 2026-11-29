@@ -1,0 +1,4 @@
+#sheet v1
+A1 =20#sheeµµµ(A3:F1)2 = L= 4
+C1 = SUM(A3:F1)
+C2 = MAX(A5:G5, 9)

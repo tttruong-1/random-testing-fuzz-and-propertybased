@@ -1,0 +1,5 @@
+#sheet v1
+ASUM1 = "apple"
+A2= A2 < A2
+B2 = A1 == "ap/1eg"
+B6 = LEN(A2) >= 6

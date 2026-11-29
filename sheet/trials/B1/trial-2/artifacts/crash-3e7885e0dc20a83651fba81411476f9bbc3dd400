@@ -1,0 +1,3 @@
+#sheet v1
+# D MIN(D1:A1)
+A3 = SUM(+D1:B5, D1:D5, D1:D5, 4)

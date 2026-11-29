@@ -1,0 +1,4 @@
+#sheet v1
+CMAX1 = 2.75
+CC1= -1.5e1
+TC2= MIN(C1, C1:B2)

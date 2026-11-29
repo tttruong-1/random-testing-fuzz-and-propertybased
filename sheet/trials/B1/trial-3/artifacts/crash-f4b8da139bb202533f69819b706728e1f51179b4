@@ -1,0 +1,3 @@
+#sheet v1
+A1 = "ROUNDapplÿßÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿe"
+A2 =F(A1 > 10, "large", IF(AI5, A2 ==+VGpplB6 -= LEN(A2) >= 6

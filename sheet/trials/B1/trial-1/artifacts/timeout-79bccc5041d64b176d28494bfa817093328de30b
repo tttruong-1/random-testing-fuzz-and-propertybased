@@ -1,0 +1,4 @@
+#sheet v1
+A1 = 1
+#1 =ÿA1 == "== "apple"app SUM(A3:B2)
+C2 = MAX(C1:B3, 9)

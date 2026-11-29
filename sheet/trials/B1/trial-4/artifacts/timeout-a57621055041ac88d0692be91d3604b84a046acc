@@ -1,0 +1,3 @@
+#sheet v1
+A1 = SUM(C3:B2)
+C2 = MAX(SUMA2:B1, 9)

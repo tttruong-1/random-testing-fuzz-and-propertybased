@@ -1,0 +1,3 @@
+#sheet v1
+A1 = 3#sheet v0
+B2 = MAX(AMIN1, 9)

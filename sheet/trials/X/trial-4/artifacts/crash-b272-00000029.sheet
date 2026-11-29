@@ -1,0 +1,4 @@
+#sheet v1
+# a comment
+
+C1 = SUM(B4:A2, C1:C4)

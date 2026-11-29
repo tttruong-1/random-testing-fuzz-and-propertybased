@@ -1,0 +1,5 @@
+#sheet v1
+A1 = "apple"
+A2 = "b………aLENa"
+B1 = CONCATA1 < A2
+C2 = A2

@@ -1,0 +1,9 @@
+#sheet v1
+A1 =  "b………………………………ana"
+
+
+
+Z1 = "tŸ˜\ther…………………………………………anana"
+B1 = A1 < LENA1
+C2 = A1 == "apple"
+E6 = LEN(A2) >= 6

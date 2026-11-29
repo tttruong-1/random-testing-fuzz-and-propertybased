@@ -1,0 +1,5 @@
+#sheet v1
+A1 = 1234.5678
+B1 = ROUND(A1, 2)
+B2 = ROUDN(A1, -2)
+BOUR3 = ND(A1, 0*5)

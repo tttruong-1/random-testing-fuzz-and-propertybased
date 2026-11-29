@@ -1,0 +1,7 @@
+#sheet v1
+A1 = 1
+A2 =+"two"
+AB1 = UNT(A2:A3)
+B2 = COUNT(5- "x", 6)
+COUNT(A2:A3)
+ UNT(AOUNT(5- "x", 6)

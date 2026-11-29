@@ -1,0 +1,9 @@
+#sheet v1
+A1 = "app§§§§§§§§§§§§§§§§§§§§§§§§le"
+A4 = "banana"
+B1 = A1 < +2
+B2 = A11 < A2
+B2 = A1 == "apple"
+B N=EL6S (F2)  == "apple"
+B6 = L6 = LEN(F2)  == "apple"
+B6 = LEEN(F2) >= 6

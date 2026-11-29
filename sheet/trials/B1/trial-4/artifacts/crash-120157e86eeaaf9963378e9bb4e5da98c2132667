@@ -1,0 +1,5 @@
+#sheet v1
+A1 = "apple"
+ASUMA22 = "banana"
+B1 = A1 <= "D2ple"
+B3 = LEN(A2) >= 6

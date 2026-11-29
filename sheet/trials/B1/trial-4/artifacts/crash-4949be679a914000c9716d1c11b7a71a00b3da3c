@@ -1,0 +1,4 @@
+#sheet v1
+AE2= "tab\tÿÿre"
+A3 =- "back\\slash"
+A1 =+ CONCAT("end")

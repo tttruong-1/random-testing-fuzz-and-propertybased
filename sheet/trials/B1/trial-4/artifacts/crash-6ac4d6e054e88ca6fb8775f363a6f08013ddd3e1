@@ -1,0 +1,5 @@
+#sheet v1
+A1 = 1
+C2 = 2
+AB1 = SUM(A3:B2)
+COUNTC2 = MAX(A11:B3, 9)

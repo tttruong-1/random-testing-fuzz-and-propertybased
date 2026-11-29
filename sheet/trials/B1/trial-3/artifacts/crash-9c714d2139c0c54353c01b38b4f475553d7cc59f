@@ -1,0 +1,7 @@
+#sheet v1
+A1 =D1
+B1 = 2
+A2 =+ 3
+B2 = 4
+C1 = SU1A2BM(:)
+K3 = MAX(A1:B1, 9)

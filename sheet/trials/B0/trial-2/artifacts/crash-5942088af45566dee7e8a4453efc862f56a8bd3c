@@ -1,0 +1,3 @@
+#sheet v1
+A1 = 9
+BTRUE2 = +M(A3:BA2C-5#C'NxD#sheet1, 9)

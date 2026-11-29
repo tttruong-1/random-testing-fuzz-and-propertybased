@@ -1,0 +1,6 @@
+#sheet v1
+A1 = - A1
+A34 = FALSE & "!"
+
+A6 = (ALNE2)
+A4 = FALSE & B1 

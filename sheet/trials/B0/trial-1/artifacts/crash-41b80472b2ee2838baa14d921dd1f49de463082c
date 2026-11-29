@@ -1,0 +1,4 @@
+#sheet v1
+# R es may cover undef
+A1 = AVER1
+# R = SUM('0:D5< 4(

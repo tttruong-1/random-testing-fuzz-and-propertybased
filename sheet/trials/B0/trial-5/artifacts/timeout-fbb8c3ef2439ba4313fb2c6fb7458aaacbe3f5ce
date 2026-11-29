@@ -1,0 +1,3 @@
+#sheet v1
+C1 = 2.750/0-0#e4aA we1#e4aA we1#C0/0-0#ROUND(C1, 1)
+D2 = COUNT(UNC1:C2)

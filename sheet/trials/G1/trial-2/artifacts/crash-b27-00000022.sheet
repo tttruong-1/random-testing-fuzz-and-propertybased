@@ -1,0 +1,2 @@
+#sheet v1
+C4 = MAX(A3:D4, A4:C4, D1:B3) * -FALSE

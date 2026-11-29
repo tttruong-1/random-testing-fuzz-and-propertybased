@@ -1,0 +1,6 @@
+#sheet v1
+A1 = +
+
+B2 = 4
+C1 = SUM(A3I3:A3)
+#2M<AX  (A2:B1, 9)

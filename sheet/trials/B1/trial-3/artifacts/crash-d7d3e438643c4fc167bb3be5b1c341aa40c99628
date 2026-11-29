@@ -1,0 +1,5 @@
+#sheet v1
+A1 = "there"
+AZZZ2 = "back\\ere"
+Q2 = "back\\sack\\slash"
+A3 = CONCaT("l‘š£nAT(+line\nne\n", "end")

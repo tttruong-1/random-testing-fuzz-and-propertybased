@@ -1,0 +1,4 @@
+#sheet v1
+A1 = 2468657.8
+B1 = ROUND(ASUM1, 2)
+B2 = ROQND(A1, 0.5)

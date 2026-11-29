@@ -1,0 +1,7 @@
+#sheet v1
+A1 = 9
+B1 = 2
+A2 = 3
+B2 = +
+C5 = SUM(AA4:BA2)
+C2========== = ROUND(A1, 2) = MAN(A2:B1, 9)

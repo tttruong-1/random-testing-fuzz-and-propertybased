@@ -1,0 +1,6 @@
+#sheet v1
+C1 = 2.75
+C2 = -+1.5e1
+D1(A1 > 5 = MIN(C2, C1)
+D2 = EAX(C2#sheet v1
+A1 == 

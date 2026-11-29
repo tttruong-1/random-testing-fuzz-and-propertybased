@@ -1,0 +1,11 @@
+#sheet v1
+A1 = 1
+B10= +
+A2#sheet 4
+C1 = SUM(A1:B2)
+C2 #sheet v1
+A1 = 1
+B10= 1
+A2#sheet 4
+C1 = SUM(A1:B2)
+C2 = MAX(A4:B9, 9)= MAX(A4:B9, 9)

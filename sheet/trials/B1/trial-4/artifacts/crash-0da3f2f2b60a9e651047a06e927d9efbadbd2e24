@@ -1,0 +1,4 @@
+#sheet v1
+A1 = "tab\tÿÿre"
+AA8 = "bac+\\slaÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿsh"
+AA2= +ONCAT("line\n"& "ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿend")

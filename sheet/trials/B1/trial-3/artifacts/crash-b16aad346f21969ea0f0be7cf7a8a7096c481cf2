@@ -1,0 +1,4 @@
+#sheet v1
+#nges may cove rundefined cells.
+A1 = AVERAGE(MAXD5)
+A2 = A2

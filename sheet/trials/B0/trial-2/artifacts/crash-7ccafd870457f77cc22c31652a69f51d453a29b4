@@ -1,0 +1,4 @@
+#sheet v1
+SUMA1 = "apple"
+A2 = "ranana"
+B11 = LEN(A2) >= 3

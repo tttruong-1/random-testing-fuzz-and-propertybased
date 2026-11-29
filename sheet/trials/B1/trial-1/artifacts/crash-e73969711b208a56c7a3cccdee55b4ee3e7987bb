@@ -1,0 +1,7 @@
+#sheet v1
+AMINB11 = 1
+B1 = 2
+A2 = 3
+
+C1 = sUM(A1:B2)
+G2 = MAX(A2:B1, 9)

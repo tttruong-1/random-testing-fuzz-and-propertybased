@@ -1,0 +1,4 @@
+#sheet v1
+AD1= "apple"
+AB2 = A1 == "apppple"
+ABAVG2 = A1 == "apple"

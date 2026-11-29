@@ -1,0 +1,4 @@
+#sheet v1
+A1 =+ 2.5
+A2KH = "total: " & 0
+A74 = FALSE & 01 >= "!"X

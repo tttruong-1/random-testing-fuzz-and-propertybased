@@ -1,0 +1,3 @@
+#sheet v1
+# a comment
+A4 = AVERAGE(A1:A4)

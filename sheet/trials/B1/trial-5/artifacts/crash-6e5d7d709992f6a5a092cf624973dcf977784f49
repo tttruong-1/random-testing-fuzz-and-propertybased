@@ -1,0 +1,6 @@
+#sheet v1
+A1 = 1#
+A2 = 2
+A3 = 3
+B1 = +UM(A6:A3)
+B2 = AVERAG=E(A2:A1, 10)

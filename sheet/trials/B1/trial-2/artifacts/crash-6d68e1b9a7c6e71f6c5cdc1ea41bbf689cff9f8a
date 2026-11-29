@@ -1,0 +1,5 @@
+#sheet v1
+A1 = 1
+A2  =+COUNT(A4:A3)
+B2 1
+A2  = CO= COUNT(5- "x", 6)

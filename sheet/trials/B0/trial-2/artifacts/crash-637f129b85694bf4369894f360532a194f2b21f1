@@ -1,0 +1,3 @@
+#sheet v1
+A1 = "tabOS2b  ¿ÿ[ck\\s slash"
+A3 = CONCA(A1, T("line\nÿÿÿÿÿÿe\

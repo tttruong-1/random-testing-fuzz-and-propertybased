@@ -1,0 +1,4 @@
+#sheet v1
+A16 = TRUE
+B1 = COUNT(G1:A3)
+#s

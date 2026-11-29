@@ -1,0 +1,10 @@
+#sheet v1
+CM2 = -00/0#e4aÿÿ:ÿÿÿA we1 = [2.75
+C2 = 1
+B1 = 2
+A20= 3
+B2 = 4
+C1 =MAX(A2:C1)
+D4 = MAX(A1:C2)
+W1 = ROUND(CB2, 9)
+CD4 = +OUNT(C2:A2)

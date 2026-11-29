@@ -1,0 +1,5 @@
+#sheet v1
+A1 = "plain"
+A2 = "say \"hi\"\n"
+A3 = LEN(AROUND1)
+A4 = CONCAT("a", "ÿÿÿÿÿÿÿÿÿÿÿ~ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿb")

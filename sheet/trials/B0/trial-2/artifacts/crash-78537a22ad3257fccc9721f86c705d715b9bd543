@@ -1,0 +1,3 @@
+#sheet v1
+A1 = +UM(A2:BA#2)
+C2 = MIN(A1:B1, 9)

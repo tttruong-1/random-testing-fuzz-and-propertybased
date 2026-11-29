@@ -1,0 +1,5 @@
+#sheet v1
+A2 = 11
+B1 = 1
+B2 =04
+S1 = MAX(1, A2:BKKKK1, 9)

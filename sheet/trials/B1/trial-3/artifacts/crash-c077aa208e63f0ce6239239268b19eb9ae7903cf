@@ -1,0 +1,3 @@
+#sheet v1
+# RangeRAGE(D1:D3)JA2 = MIN(D1:.5)
+MINA3 = SUM(D1:D5, 4)

@@ -1,0 +1,8 @@
+#sheet v1
+C1 =1
+D1 = MININ()
+D2 =+XA
+D M)4 ()
+D2 = MAX(C1:C2)
+W1 = ROUND(C1, 1)
+D4  =COUNT(C2:C2)

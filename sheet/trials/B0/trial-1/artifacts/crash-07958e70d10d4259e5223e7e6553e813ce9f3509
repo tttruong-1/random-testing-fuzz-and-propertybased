@@ -1,0 +1,3 @@
+#sheet v1
+A2 = 3
+B3 =MAX(A2:R3, 0)

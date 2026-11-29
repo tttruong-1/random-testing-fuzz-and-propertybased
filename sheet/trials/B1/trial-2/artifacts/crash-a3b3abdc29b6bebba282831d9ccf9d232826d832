@@ -1,0 +1,4 @@
+#sheet v1
+AIIII1 = 7
+E1 = IF(A1 > 5, IF(A1 > -10, "large", "-edium"), "smáll")
+B2 = IF(A1 == 7, 1, 0)

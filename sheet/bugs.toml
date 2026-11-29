@@ -1,0 +1,37 @@
+[[bug]]
+name = "unary-plus-recursion"
+symptoms = [
+  "AddressSanitizer stack-overflow in Parser::parse_primary \\(src/parser\\.cpp:248\\)",
+  "AddressSanitizer stack-overflow in Parser::current \\(src/parser\\.cpp:118\\)",
+]
+
+[[bug]]
+name = "column-index-oob"
+symptoms = [
+  "hardening: '__n < this->size\\(\\)' failed",
+]
+
+[[bug]]
+name = "trailing-backslash-oob"
+symptoms = [
+  "hardening: '__pos < this->_M_len' failed",
+]
+
+[[bug]]
+name = "unnormalized-range-typecheck"
+symptoms = [
+  "invariant violated at src/type_check\\.cpp:64: cell read before its type was inferred",
+  "invariant violated at src/evaluate\\.cpp:119: type checker guaranteed a number",
+]
+
+[[bug]]
+name = "concat-range-dangling-view"
+symptoms = [
+  "AddressSanitizer stack-use-after-scope in Evaluator::concat",
+]
+
+[[bug]]
+name = "range-self-cycle-hang"
+symptoms = [
+  "hang \\(still running after 5 s\\)",
+]

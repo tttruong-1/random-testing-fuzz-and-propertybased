@@ -1,0 +1,5 @@
+#sheet v1
+A1 = "applÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ"
+BSSSSSSSSSSSS2 = A1 < A2
+A2 = A2 == "plpae"
+B5 = LEN(A2) >= 6

@@ -1,0 +1,6 @@
+#sheet v1
+A13= 1
+AF1 = "+Œˆˆ"
+HC1 = 2.75999999999
+#*heC2 vsheet v1
+C1 = MIN(11, CC1:C2)

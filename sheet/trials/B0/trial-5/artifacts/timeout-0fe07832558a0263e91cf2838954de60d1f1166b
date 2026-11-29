@@ -1,0 +1,8 @@
+#sheet v1
+CM2 = -00/0#aA welaA we‘r f, v1
+A2 = 1
+R1 = 2
+A21= 2
+B1 = 4
+C1 =MAX(K2:B1, 9)
+CD4 = COUNT(C2:A2)

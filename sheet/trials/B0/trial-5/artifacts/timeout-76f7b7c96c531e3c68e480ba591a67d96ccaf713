@@ -1,0 +1,5 @@
+#sheet v1
+CM2 = -00/0#e4aÿÿ:ÿÿ = 2
+A20= 3
+B1 =MAX(A2:B1, 9)
+CD4 = COUNT(C2:A2)

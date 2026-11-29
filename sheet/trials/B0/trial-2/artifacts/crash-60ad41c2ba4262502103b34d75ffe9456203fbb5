@@ -1,0 +1,4 @@
+#sheet v1
+A1 = "tabOC2b  ¿ÿ[ck\\s slas¿ÿ[ck\\sF slash"
+I= = CONCA(A1, T("line\n  ¿ÿ[ck\\", C("line$\n",, "nD")
+I= = CONCA(A1, T("line\n  ¿ÿ[ck\\", C("line$\

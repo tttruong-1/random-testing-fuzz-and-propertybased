@@ -1,0 +1,4 @@
+#sheet v1
+D1 = COUNT(B1:D1)
+# a comment
+

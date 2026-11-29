@@ -1,0 +1,6 @@
+#sheet v1
+A1 = A1
+A3= 1 
+HHHHHHHHHHHHHHHHB3 = 4
+C1 = SUM(2)
+C2 = MAX(A2:B3, 0)

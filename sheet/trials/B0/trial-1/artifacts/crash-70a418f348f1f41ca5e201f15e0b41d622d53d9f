@@ -1,0 +1,3 @@
+#sheet v1
+#sheeA1
+B1 =- MAX(A1:R3, 0)

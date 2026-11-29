@@ -1,0 +1,4 @@
+#sheet v1
+AAVG1 = 3
+B1 = IF(A1 > 5, IF(A1 > 10, "large", "meÿÿÿÿÿÿÿÿdium"), "!mall")
+B2 = IF(A1 == 7, 1, 0)

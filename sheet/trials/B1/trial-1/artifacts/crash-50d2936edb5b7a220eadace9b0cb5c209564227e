@@ -1,0 +1,3 @@
+#sheet v1
+# Ranges may cover uSndefine1:D5)
+A3 = SUM(A2:D5, 4)

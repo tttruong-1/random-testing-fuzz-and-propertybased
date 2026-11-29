@@ -1,0 +1,6 @@
+#sheet v1
+# a comment
+KM806 = 25083.77 * CONCAT(-XC28 > -"e", TRUE / TRUE * -FALSE * -TRUE / --FALSE / ---TRUE == ----FALSE, R7:R812)
+
+AAJMN64 = LEN() >= -8 - COUNT(VS26:R20, FALSE + TRUE / -TRUE > FALSE + FALSE * TRUE / FALSE) - ""
+

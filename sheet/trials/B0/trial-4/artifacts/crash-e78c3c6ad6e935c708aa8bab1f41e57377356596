@@ -1,0 +1,4 @@
+#sheet v1
+A1 = "appeeeeeeeeeeeeeeeeeeeeele"
+ALEN3 = "b………ple"
+B6 = LEN(A2) >= 6

@@ -1,0 +1,5 @@
+#sheet v1
+# Totals for week°
+A1 =+  31  1
+AB12 =A1  *A 3
+AZ99 = AB	A1 

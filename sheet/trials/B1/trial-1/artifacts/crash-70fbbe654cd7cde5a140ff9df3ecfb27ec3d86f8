@@ -1,0 +1,6 @@
+#sheet v1
+A1 =21
+B1 = +
+A3 = 3
+B2 UM(A1:B2)
+C2 = MAA2X(C4:B3, 9)

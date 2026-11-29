@@ -1,0 +1,3 @@
+#sheet v1
+A1 = "pB				pa도도도도도도�\n"
+MAXA1 = LEN(A1)

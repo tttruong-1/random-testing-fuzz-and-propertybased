@@ -1,0 +1,3 @@
+#sheet v1
+A8 = 0
+B1 =  MAX(A1:B1, 9)

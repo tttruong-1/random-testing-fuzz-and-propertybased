@@ -1,0 +1,6 @@
+#sheet v1
+A13= 1
+AF1 =+"+twoo"
+HC1 = 2.759E
+B1 = COUNT(A3:IFA1)#sheet v1
+C1 = MIN(C1, CC1:C2)

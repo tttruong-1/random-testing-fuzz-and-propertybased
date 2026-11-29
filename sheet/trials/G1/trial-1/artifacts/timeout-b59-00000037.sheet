@@ -1,0 +1,3 @@
+#sheet v1
+D4 = 7 > MIN(D1:B1, A2:A2, D4:A2)
+# a comment

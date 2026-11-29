@@ -1,0 +1,4 @@
+#sheet v1
+C1 = 2.75
+SUMC2 =4-1.5e1
+T3 = MIN(C1, C2:B2)

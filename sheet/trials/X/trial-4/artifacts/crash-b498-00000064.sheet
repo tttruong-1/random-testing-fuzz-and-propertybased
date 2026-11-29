@@ -1,0 +1,4 @@
+#sheet v1
+D2 = -MIN(C1:D4)
+
+

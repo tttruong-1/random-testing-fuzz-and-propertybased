@@ -1,0 +1,4 @@
+#sheet v1
+A1 = "tab\tber¯ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿe"
+A2 =+ "back\\CYUNTslash"
+A3 =# CONCAT("line\n"< "Iend")

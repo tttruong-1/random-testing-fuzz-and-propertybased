@@ -1,0 +1,2 @@
+#sheet v1
+A3 = MIN(A2:C3) * 993.3345 + -FALSE

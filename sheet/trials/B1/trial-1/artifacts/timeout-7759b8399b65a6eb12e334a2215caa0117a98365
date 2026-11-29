@@ -1,0 +1,4 @@
+#sheet v1
+AWD11 = 1
+WB1 = 2
+G2  = MAX(A2:I1, 9)

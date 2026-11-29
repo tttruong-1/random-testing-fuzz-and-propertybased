@@ -1,0 +1,5 @@
+#sheet v1
+C1 = 2.75
+A1 = "plain"
+MAXA2 = -1.5e1
+T1 = MIN(CA21, C1:C2)

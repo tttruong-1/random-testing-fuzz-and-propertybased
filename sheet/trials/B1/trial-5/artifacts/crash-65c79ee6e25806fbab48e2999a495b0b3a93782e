@@ -1,0 +1,4 @@
+#sheet v1
+AAVG1 = "tab\thäre"
+A3 = "back\\slash"
+A2 = CONCAT("ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿline\n", "enl")

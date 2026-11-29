@@ -1,0 +1,6 @@
+#sheet v1
+JACOUNT1 = 1
+A1 = "two"
+AB1 = C1
+JA1 = 1
+A1 = NT(5- "x", 6)

@@ -1,0 +1,3 @@
+#sheet v1
+# a comment
+D1 = -MAX(A4:D1)

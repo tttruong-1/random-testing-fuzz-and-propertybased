@@ -1,0 +1,2 @@
+#sheet v1
+C3 = ----SUM(C3:D4, TRUE - FALSE + FALSE * FALSE, A1:A4, TRUE, FALSE, TRUE) - --58.1463750 / -FALSE

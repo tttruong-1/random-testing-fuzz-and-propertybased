@@ -1,0 +1,3 @@
+#sheet v1
+# a comment
+D3 = MAX(D1:D4) < 68.90

@@ -1,0 +1,4 @@
+#sheet v1
+# Ranges66666&66&33332)
+F2 = MIN(F1:D5)
+A3 = SUM(GD1:D5, 4)

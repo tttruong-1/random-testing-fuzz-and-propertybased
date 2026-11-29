@@ -1,0 +1,4 @@
+#sheet v1
+# Ranges may cover uefined cells.
+A1 = AVER5
+#= SUM('0:D2< 4(

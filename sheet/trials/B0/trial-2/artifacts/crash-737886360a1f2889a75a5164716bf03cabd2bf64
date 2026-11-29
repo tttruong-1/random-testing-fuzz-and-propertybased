@@ -1,0 +1,3 @@
+#sheet v1
+A1 = "app =A1 ? apple"
+B4 =+ PEN(92) >= 6

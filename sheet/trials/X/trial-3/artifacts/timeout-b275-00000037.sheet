@@ -1,0 +1,2 @@
+#sheet v1
+B2 = COUNT(B3:D4, FALSE, D2:B1)

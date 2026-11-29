@@ -1,0 +1,4 @@
+#sheet v1
+ACOUNT13 = TRUE
+B1 = COUNT(FA2:AB16)
+B2 = COUNT(5, "x", 6)

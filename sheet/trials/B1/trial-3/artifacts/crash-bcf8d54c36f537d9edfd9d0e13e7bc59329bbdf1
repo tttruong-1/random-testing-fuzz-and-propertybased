@@ -1,0 +1,4 @@
+#sheet v1
+A1 =+ 7
+J11F=I A ( > 5, IB(A1 - 10, "large", "medium"), "small")
+B2 = IF(A1 == 0)

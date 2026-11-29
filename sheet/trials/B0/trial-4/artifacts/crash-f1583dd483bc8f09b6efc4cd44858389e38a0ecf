@@ -1,0 +1,5 @@
+#sheet v1
+##sheC0
+A1 = TRUE
+BLEN1 = COUNT(A2:A3)
+##s

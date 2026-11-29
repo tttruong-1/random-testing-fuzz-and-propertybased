@@ -1,0 +1,4 @@
+#sheet v1
+A1 = "tab\there"
+A2 = "back\\sack\\sla†•Œ"
+A3 = CONCAT("line\n",+ "end")

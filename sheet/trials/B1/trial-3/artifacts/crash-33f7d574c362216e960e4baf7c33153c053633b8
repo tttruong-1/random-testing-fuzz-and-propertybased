@@ -1,0 +1,4 @@
+#sheet v1
+
+C3 =+ 4
+B1 = SAVERAGE(A4:AC1B20)

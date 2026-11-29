@@ -1,0 +1,5 @@
+#sheet v1
+A1 =21
+B1 = 2
+A2 = SUM(A3:F2)
+CJ2 = MAX(A5:G3, 9)

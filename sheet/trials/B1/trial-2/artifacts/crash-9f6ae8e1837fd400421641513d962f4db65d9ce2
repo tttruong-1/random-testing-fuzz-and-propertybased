@@ -1,0 +1,5 @@
+#sheet v1
+A1 = 1
+A2 = "two"
+A11 = COUNT(A2:A3)
+SUMB2 = COUNT(5- "x", 6)

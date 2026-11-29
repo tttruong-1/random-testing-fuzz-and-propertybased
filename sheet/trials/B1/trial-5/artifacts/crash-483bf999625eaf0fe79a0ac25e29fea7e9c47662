@@ -1,0 +1,9 @@
+#sheet v1
+SUMA1 = 1
+B1 = 2
+A2 = 3#sheet vB11
+C1 = 2.75
+C2 = -1.5e1
+D1 = MIN(C1, C2)
+D2 = MAX(C1:C2)
+

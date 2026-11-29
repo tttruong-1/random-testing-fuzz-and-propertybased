@@ -1,0 +1,4 @@
+#sheet v1
+ACC121 = 7
+B1 = I(+A1 > 5e-, "me#sheet v0ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ=ÿÿÿÿ~dŸŠ’ÝÖÓßÝsmall")
+B2 = IF(A

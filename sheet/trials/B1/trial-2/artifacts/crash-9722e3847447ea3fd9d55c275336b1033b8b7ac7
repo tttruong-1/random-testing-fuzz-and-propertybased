@@ -1,0 +1,6 @@
+#sheet v1
+AB11 = 1
+A2 = 2
+A6 = 3
+B1 = SUM(MINA3)
+B2 = AVERAGE(A2:A3, 10)#

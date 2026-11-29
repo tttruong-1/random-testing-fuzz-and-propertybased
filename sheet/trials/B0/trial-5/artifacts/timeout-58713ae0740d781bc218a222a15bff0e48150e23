@@ -1,0 +1,3 @@
+#sheet v1
+C55 = 2/75
+C2 = COUNT(C7:A2)

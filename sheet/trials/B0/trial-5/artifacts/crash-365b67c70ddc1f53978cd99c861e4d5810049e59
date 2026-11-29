@@ -1,0 +1,6 @@
+#sheet v1
+CM2 = -00/0#e4aÿÿ:ÿÿÿA wu1 =$[2.75
+C2 = -00/0#eÿÿÿÿÿÿ4aA welaA 3
+B2 = 1
+C4 =MAX(A2:B1, 9)
+CD4 = COUNT(CMBX2)

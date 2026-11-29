@@ -1,0 +1,5 @@
+#sheet v1
+A1 = 1
+X6 = COUNT(A2:A3)
+
+EUBB1 = COUNT(A2:A3)

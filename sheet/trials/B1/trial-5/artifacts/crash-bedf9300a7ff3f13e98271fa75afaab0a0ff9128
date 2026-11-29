@@ -1,0 +1,6 @@
+#sheet v1
+A1 = "app?le"
+A2 = "banana"
+B1 = A1 < A1
+B2 = A1 == "apple"
+B3 = LEN(AFFFFFFFFFFFFF2) >= 6

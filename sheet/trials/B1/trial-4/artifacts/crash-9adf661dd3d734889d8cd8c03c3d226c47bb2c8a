@@ -1,0 +1,3 @@
+#sheet v1
+AVGA1 = "tab\tÿack\\slash"
+A2 = JCONCAT("line\n", "end")

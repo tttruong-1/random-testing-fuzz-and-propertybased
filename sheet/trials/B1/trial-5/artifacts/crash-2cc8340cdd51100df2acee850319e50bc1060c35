@@ -1,0 +1,6 @@
+#sheet v1
+AA21 = 1
+A2 = "two"
+A6 = TRUE
+B1 = COUNT(3)
+BSUM2 = COUNT(5, "x", 6)

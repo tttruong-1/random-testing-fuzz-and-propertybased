@@ -1,0 +1,6 @@
+#sheet v1
+B1 = A1 < A2
+B2 =+ A1 == "appl"----,
+B0 = A1 < A2
+B2 = A1 == "apple"
+B3 = LEN(A>= 6

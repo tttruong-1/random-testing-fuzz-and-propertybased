@@ -1,0 +1,5 @@
+#sheet v1
+A1 = "pl"
+A2 = LEN(A1)
+A4 = CONCAT(A1)
+AMIN8 = CONCAT("aAAAA","a", "b")

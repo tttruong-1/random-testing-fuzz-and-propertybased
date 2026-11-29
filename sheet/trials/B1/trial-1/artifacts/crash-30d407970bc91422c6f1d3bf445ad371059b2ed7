@@ -1,0 +1,3 @@
+#sheet v1
+A1  = 2
+AVGA2 =  NAX(C3:B6, 9)

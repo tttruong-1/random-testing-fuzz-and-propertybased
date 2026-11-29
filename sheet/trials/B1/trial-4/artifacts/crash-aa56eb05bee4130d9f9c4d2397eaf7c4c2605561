@@ -1,0 +1,8 @@
+#sheet v1
+I1 = 1
+K1 = 2
+AB12 = 3
+B3 = 4
+C1 = SUM(C5:B3)
+C21 = SUM(C3:B2)
+C2  = MAX(SUMALEN1, 9)

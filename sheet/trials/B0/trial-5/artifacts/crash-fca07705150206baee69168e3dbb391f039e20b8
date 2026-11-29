@@ -1,0 +1,5 @@
+#sheet v1
+C1 =IN(+
+D2 = MAX(C1:C2)
+W1 = ROMIN(C2:C2) -1.5e1
+D1 = MIN()

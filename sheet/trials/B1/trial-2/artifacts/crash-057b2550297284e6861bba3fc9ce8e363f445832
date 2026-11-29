@@ -1,0 +1,5 @@
+#sheet v1
+
+B1 = ROUND(A1, RO(U(+((((((((((((((1) -2)
+B2 R3  =#sheet v1
+A1 =UNM A1, 1.5)

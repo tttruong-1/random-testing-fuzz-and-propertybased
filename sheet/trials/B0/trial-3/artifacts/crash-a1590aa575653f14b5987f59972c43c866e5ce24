@@ -1,0 +1,3 @@
+#sheet v1
+# Rasgen may cover undefined cells.
+A1 = AVERAGE(DTRT5, 4)

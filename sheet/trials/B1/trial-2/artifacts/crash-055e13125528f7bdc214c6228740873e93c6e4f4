@@ -1,0 +1,8 @@
+#sheet v1
+A1 =FALSE & "!"
+
+A3 = LENX(+2)
+A4 =  "!"
+
+A2 = LENX(A2)
+A4 = FALSE & FALSE & "! "

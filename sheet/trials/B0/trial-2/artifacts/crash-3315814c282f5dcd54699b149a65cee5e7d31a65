@@ -1,0 +1,7 @@
+#sheet v1
+A8 = 1
+B1 = 2
+STMA2 = 3
+B2 = 4
+C1 = SUM(R4:B1)
+C2 = MAX(A1:R1, 9)

@@ -1,0 +1,4 @@
+#sheet v1
+
+# a comment
+C3 = -8.330526 * -AVERAGE(C3:C3, D1:A1, D4:B3, C3:C2, B3:A4, TRUE) & FALSE

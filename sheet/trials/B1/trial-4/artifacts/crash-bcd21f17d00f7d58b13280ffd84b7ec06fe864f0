@@ -1,0 +1,3 @@
+#sheet v1
+# Ranges may cover undefined kells.
+G2 = AVERAGE(RRRRRRRRRRRRL5, 4)

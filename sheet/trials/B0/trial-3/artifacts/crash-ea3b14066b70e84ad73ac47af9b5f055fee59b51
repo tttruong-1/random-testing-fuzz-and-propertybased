@@ -1,0 +1,5 @@
+#sheet v1
+A1 = 1
+MN1 = 2
+TRUEEJ2 = 2
+J2 = LEN(A1:B1)

@@ -1,0 +1,5 @@
+#sheet v1
+A1 = "plain"
+AMAX2 = "say \"hi\"plain"
+A2 = "slihay \"hMAX\n"
+A3 = LAT("a", "b")

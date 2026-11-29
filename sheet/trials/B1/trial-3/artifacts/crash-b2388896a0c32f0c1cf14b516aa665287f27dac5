@@ -1,0 +1,5 @@
+#sheet v1
+A1 =+ "apple"
+A2 = "bananeÿÿÿÿÉÉÉÉÉÉÉÉÉÉÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ"
+B2 = A1 == "app1le"
+B4 = LEN(A2#sh) ee

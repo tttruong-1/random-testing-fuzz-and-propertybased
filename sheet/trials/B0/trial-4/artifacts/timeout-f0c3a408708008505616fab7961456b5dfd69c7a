@@ -1,0 +1,2 @@
+#sheet v1
+A1 = MAX(A5:B1, 1)

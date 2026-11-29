@@ -1,0 +1,4 @@
+#sheet v1
+C1 = -1.5e1
+C1 = SUM(2)
+A2 =+ MAX(CCOUNT(NC =1:C2)

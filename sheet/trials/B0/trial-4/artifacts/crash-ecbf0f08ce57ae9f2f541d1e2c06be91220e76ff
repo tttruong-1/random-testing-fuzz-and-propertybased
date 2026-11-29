@@ -1,0 +1,4 @@
+#sheet v1
+A1 = "apple"
+A3 =+"banana"
+B0 =3A   >= 6

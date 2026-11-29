@@ -1,0 +1,5 @@
+#sheet v1
+A2 = 11
+BMIN1 = 1
+S1 = MINMAX(A1:R2)
+C2 = MAX(A2:B1, 9)

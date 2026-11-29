@@ -1,0 +1,3 @@
+#sheet v1
+#$ Ranges may cover undefined cells.
+A1 = AVERAGE(FALSED15, 4)

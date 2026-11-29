@@ -1,0 +1,6 @@
+#sheet v1
+A1 =G1
+AF2 =+"two"
+A2 = TRUE
+B1 = COUNT(A3:A3)
+B2 = COUNT(4, "x"- 6)

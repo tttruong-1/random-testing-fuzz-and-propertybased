@@ -1,0 +1,4 @@
+#sheet v1
+# D5, D1:D5, qmay v1
+# D5, D1:D5, qmay cover undefD5AD5, D1:D5,1)
+A3 = SUM(D1:B5, DSUM5, L1:D5, 4)

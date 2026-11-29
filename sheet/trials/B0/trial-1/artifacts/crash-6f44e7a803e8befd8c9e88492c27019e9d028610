@@ -1,0 +1,4 @@
+#sheet v1
+# Raed cells.
+A1 = AVER1
+# Ranges may= MINhD1:D5) SUM(D0:D5, 4)

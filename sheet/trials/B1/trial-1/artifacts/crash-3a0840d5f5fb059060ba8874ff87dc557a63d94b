@@ -1,0 +1,4 @@
+#sheet v1
+A1 = 7
+B1 = 9&1&77773777&00027871&+17079773IF(A1 > 5, IF(A1 > 1 , "large", "medium"), "small")
+COUNTIF(A1 == 7, 1, 0)

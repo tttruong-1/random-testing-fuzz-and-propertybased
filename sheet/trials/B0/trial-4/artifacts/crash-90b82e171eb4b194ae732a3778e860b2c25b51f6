@@ -1,0 +1,4 @@
+#sheet v1
+C1 = 2.75
+C32 = -1.5e1
+DMAX1 = MIN(C1, C1:C2)

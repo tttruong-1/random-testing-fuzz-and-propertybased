@@ -1,0 +1,5 @@
+#sheet v1
+# a comment
+
+D3 = 5.04725 < ----823.997
+C2 = --MIN(B4:A2, B1:D4, TRUE, TRUE) / 390.235507

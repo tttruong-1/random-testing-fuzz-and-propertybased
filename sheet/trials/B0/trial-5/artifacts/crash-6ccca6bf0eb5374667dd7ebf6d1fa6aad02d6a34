@@ -1,0 +1,6 @@
+#sheet v1
+A1 = "tab\there"
+C2 = "מממממממממback\\slash"
+A2 = +
+
+A1 = CONCAT("ligggggggggggggggggggggggggne\n", "hed")

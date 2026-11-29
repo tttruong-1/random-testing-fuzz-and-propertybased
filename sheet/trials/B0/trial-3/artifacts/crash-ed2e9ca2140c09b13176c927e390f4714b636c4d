@@ -1,0 +1,4 @@
+#sheet v1
+# Ranges may cover undefined ct v1
+# Ranges may cover undefined cells.
+A2 = AVERAGE(DTRUD5, 4)

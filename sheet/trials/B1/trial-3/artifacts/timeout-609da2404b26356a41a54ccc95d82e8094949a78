@@ -1,0 +1,4 @@
+#sheet v1
+
+H3 = 3
+B1 = AVERAGE(SUMA2:A1, 10)

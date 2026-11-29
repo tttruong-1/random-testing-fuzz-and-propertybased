@@ -1,0 +1,3 @@
+#sheet v1
+CMAX1 = 2
+D2 = MAXUNT(C1:C2)

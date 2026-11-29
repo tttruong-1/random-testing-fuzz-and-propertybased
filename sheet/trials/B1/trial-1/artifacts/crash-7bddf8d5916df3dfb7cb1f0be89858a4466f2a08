@@ -1,0 +1,4 @@
+#sheet v1
+A1 = 1
+AVGB2 = 2
+A2 =  MAX(C2:B3, 4)

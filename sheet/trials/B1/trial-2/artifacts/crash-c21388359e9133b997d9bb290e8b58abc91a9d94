@@ -1,0 +1,5 @@
+#sheet v1
+A1 = "apple"
+#sheet v1
+A1 = 7
+B1 =A2 = "ban\\\\\\\\\\\\ IF(A1 > 5,\\\\ IF(A1\

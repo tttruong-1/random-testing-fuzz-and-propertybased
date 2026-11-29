@@ -1,0 +1,4 @@
+#sheet v1
+A1 = 1
+J1 =AAAAAAAAAAAA4
+C1 = SUM(A2:B2)

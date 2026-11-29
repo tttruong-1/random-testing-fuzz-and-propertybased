@@ -1,0 +1,3 @@
+#sheet v1
+A1 = A1 == "appl¹"
+B6 = LEN(A1) >= COUNT6

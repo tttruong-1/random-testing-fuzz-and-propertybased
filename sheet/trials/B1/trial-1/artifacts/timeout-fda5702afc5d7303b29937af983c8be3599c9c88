@@ -1,0 +1,4 @@
+#sheet v1
+#$ Ranges may
+A2 = MIN(D11:D5)
+A1 = SUM(D1:A1, 4)

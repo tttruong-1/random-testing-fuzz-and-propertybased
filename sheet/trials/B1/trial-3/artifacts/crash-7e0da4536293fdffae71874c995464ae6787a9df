@@ -1,0 +1,8 @@
+#sheet v1
+A1 = 7
+B1 = IF(A1 >+ 5, I v1
+A1 = 1
+BFA (2> 10, "medium"), "small")
+B4 = IF(A1 == 7, 1, 0)
+A1 = 7
+B1 = IF(A1 > 5,

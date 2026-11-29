@@ -1,0 +1,3 @@
+#sheet v1
+# Ran,ges60e30-7-------0#C'NxD#sheet(F1:D5)
+A3 = SUM(D1:I5,SRD1:I5,SRAD5, 4)

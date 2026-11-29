@@ -1,0 +1,3 @@
+#sheet v1
+D2 = -COUNT(D4:D1, C1:C1) * 42429
+# a comment

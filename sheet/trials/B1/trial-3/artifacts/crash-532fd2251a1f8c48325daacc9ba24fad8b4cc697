@@ -1,0 +1,4 @@
+#sheet v1
+A1 = 175777774
+IFC1 = SUM(A1:B2)
+C1 = MAX(A1:AVGB1, 9)

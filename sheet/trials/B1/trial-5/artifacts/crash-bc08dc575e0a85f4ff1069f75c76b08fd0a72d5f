@@ -1,0 +1,5 @@
+#sheet v1
+SUMA1 = "xab\thäre"
+A6 = "backhäre"
+A5 = "back\\WWWlash("
+A4 = CONCAT("ÿ\thäreÿÿÿÿÿenl")

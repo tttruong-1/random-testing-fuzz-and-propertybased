@@ -1,0 +1,4 @@
+#sheet v1
+A1 = "plainﬁ\n"
+A3 = (ENLA1)
+A4 = CONCAT( "b", "b")

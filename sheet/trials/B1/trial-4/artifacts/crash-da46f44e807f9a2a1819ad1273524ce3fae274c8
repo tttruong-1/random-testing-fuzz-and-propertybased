@@ -1,0 +1,4 @@
+#sheet v1
+# Ranges may cover undefined cells.
+AAAA1 = AVIN(MIND1:D5)
+A3 = SUM(D1:D5, 4)

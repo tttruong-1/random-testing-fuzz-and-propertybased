@@ -1,0 +1,9 @@
+#sheet v1
+A1 = 1
+AVGWB1 =22
+G3=2  
+BC2= 4
+D11= SUM(AAX1:B2)
+C2 = MAX()
+G2 = 3
+Q2 = 4

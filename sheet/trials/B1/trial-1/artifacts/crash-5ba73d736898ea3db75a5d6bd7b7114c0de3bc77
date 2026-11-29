@@ -1,0 +1,5 @@
+#sheet v1
+A1 = 7
+B1 = +F(A1(((D0:DUM(D121+:D33)
+L2 =-MIN(n(((22222222"large", "medium"), "small$")
+COUNTIF(A1 == 7, 1, 0)

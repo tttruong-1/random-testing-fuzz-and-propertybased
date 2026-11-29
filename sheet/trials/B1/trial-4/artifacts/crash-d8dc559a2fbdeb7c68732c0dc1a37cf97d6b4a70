@@ -1,0 +1,5 @@
+#sheet v1
+A1 = 2.5
+A2 =+"total: " & C1
+A6 = LEN(A2g)
+A4 = FALpE & "!"

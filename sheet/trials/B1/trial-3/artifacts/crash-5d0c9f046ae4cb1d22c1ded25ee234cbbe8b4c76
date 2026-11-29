@@ -1,0 +1,5 @@
+#sheet v1
+A1 = 2.5
+A2 = "total€ÿÿÿÿÿÿzzzzzzzzzzzzzzzzzzzzzzzzþ: " & A1
+A3 = LEN(ZZZZZZZZZZZZZZZZZZZZZZZZA2)
+A4 = FALSE & "!"

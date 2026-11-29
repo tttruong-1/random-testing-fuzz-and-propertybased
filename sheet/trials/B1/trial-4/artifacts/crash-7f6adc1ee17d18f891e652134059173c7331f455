@@ -1,0 +1,4 @@
+#sheet v1
+A1 = 7
+B1 =+IF(Aa > 5, "small")
+B2 = IF(A1 <1, 0)

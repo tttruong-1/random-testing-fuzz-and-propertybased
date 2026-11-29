@@ -1,0 +1,4 @@
+#sheet v1
+A1 = "apple"
+A2 = TTTTTTTTTTTTTTTTTTTTT2 - A1 == "appÿÿÿÿle"
+B3 = LEN(A2) >= 6

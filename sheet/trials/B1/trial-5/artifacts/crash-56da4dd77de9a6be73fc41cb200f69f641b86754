@@ -1,0 +1,4 @@
+#sheet v1
+CMAX1 = 000#sh
+D3 = ROUND(MINC2)
+D4 = COUNT(C4>C2)

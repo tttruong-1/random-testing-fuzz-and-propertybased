@@ -1,0 +1,2 @@
+#sheet v1
+A3 = -MAX(A3:D1, A3:A2, A4:D2)

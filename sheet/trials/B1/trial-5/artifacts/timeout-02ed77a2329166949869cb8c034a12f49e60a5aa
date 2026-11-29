@@ -1,0 +1,3 @@
+#sheet v1
+C1 = 1
+T1 = MIN(C1, CIF1:C2)

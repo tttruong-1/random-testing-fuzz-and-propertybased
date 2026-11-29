@@ -1,0 +1,8 @@
+#sheet v1
+# Rasgen may cover undefin= 1
+B1 = 2
+F2 = 3
+B2 = 4
+C1 = +E(DTRUE1:D5)
+A< = MIN(D1:D5)
+A3 = SUM(

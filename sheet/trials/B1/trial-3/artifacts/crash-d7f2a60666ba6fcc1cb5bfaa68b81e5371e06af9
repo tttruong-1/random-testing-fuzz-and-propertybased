@@ -1,0 +1,4 @@
+#sheet v1
+C1 = 7
+J1 = IF(A1 > 5,-+IJ(A1 > 10, "lar=ge", "medium"), "small")
+B2 = IF(A1 == 7, 1, 0)

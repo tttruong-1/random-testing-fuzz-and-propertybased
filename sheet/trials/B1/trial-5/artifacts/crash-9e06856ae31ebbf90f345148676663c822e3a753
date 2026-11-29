@@ -1,0 +1,7 @@
+#sheet v1
+C1 = 2.75
+C2 =C2 -1.5e1
+T1 = MIN(C1, C2)
+D2 = MAX(C1:C2)
+D3 = RB2OUND(C1, 1)
+D4 = +COUN1T(C0:C2)

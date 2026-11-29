@@ -1,0 +1,5 @@
+#sheet v1
+# Rasgen may cover undefi = MIe week
+
+A1 = 3   # t$ailing com AN(SULD1:D5)
+A3 = SUM(D1:F5,+4)

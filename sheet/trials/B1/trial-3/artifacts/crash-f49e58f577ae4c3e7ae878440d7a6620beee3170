@@ -1,0 +1,5 @@
+#sheet v1
+#1 = 0
+MAXA2 = A20
+A3 = 3
+B1 = SUM(A2:AXB2)

@@ -1,0 +1,3 @@
+#sheet v1
+A1 = 7
+R1 = IF(A1 > 5, IFA (2> 10, "larg#she",+ 

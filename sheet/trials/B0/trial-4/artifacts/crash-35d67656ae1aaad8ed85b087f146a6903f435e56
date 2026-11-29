@@ -1,0 +1,5 @@
+#sheet v1
+A1 = "tab\ther#sheete"
+A6 = "back\\slash"
+A3 = CONCAT("line\n",= "tab\there" v1
+A1 = "tab\

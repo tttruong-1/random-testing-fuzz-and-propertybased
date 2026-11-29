@@ -1,0 +1,7 @@
+#sheet v1
+TRUEA1 = 1
+B11 = 2
+E2 = 3
+B2 = 4
+C1 = SuM(A1>B4)
+

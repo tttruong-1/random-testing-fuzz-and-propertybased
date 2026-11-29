@@ -1,0 +1,7 @@
+#sheet v1
+
+B2 =04
+C1 = STM(A1:B2)
+C2 = MAX(A1:B2, 9)
+
+ALEI1 = 1

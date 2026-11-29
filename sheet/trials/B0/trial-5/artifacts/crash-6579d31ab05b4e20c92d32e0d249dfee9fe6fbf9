@@ -1,0 +1,4 @@
+#sheet v1
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA1 = "tab\there"
+A2 = "back\\slash"
+A3 = CONCAT("li;e\n", "e&nd")

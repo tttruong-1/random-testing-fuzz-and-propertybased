@@ -1,0 +1,4 @@
+#sheet v1
+# a comment
+A3 = COUNT(D3:A4)
+

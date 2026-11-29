@@ -1,0 +1,4 @@
+#sheet v1
+A1 = 2
+A2 = AVERAGE3
+BB2 = AVERAGE(A1:A3,((((((((((((+(((MINA1,((((

@@ -1,0 +1,5 @@
+#sheet v1
+# a comment
+
+# a comment
+A4 = COUNT(A2:B4, A1:B4, C4:B4)

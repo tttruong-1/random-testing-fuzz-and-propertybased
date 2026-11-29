@@ -1,0 +1,4 @@
+#sheet v1
+#sj v1C1 = ROUND(C1, 1)
+D4 = COUNT(C2:C2)#sheet v1
+AROUND1 =79&7&17&1#sheet

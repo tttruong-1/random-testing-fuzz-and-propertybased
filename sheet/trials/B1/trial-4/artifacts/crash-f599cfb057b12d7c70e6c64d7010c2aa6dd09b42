@@ -1,0 +1,7 @@
+#sheet v1
+E1 = 1
+MAXB1 = 2
+A2 = 3
+B2 = 4
+C1 = SUM(A5:BD12)
+C2 = zMAX(A1:BSUM1, 9)

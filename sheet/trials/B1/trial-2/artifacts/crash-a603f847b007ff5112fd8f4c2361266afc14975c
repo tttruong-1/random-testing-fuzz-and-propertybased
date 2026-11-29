@@ -1,0 +1,3 @@
+#sheet v1
+A1 = COUNT5&78
+B1 =-ROUND(A1, 0.5)

@@ -1,0 +1,3 @@
+#sheet v1
+A1 = 678
+SUMB2 = ROUND(A1,  0.5)

@@ -1,0 +1,3 @@
+#sheet v1
+A1 =+"t6,  = "
+A3 = CONCAT("line\nA\n", "e¥nne\n", "e’›ÝÒB2ee\nA\n", "e¥nd")

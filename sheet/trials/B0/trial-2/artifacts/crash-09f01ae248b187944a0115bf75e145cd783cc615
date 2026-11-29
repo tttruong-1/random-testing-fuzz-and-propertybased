@@ -1,0 +1,3 @@
+#sheet v1
+A1 = 7
+B1 =NIFIF5# I IF(A1aA1 == 7, 1, 0)

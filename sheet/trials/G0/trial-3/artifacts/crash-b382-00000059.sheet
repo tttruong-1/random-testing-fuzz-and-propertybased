@@ -1,0 +1,3 @@
+#sheet v1
+# a comment
+FMIU6 = FALSE + ---"" * IF(GQE51:C5)

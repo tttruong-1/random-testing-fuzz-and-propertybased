@@ -1,0 +1,4 @@
+#sheet v1
+C1= MIN(C1, C1)
+D2 = MAX(C5:C2)
+W1 = ROUC1#sháet v14 = COUNT(WC1:C2)

@@ -1,0 +1,4 @@
+#sheet v1
+A1 = "apple"
+MAXA2 = "banana"
+B1 = A12(AA2) >= 6

@@ -1,0 +1,6 @@
+#sheet v1
+A1 =21#shee"say 2
+A3 = 3
+B2 = 4
+C1 = SUM(A6:F1)
+C2 = MAX(A5:G5, 9)

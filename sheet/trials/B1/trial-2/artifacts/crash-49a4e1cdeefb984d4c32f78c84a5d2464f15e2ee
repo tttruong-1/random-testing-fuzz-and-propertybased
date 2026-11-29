@@ -1,0 +1,4 @@
+#sheet v1
+# may covAERGE(G1:D5)
+A4 = MIN(D1:A1)
+A3 = MIN(D1:D5, D1:D5, DSUM5, 4)

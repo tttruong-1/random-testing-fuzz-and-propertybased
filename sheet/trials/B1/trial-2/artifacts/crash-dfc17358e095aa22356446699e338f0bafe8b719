@@ -1,0 +1,4 @@
+#sheet v1
+A1 = 1235
+A2 = "ttal: " & ASUM1
+#sheet #sheA

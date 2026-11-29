@@ -1,0 +1,5 @@
+#sheet v1
+A1 =FALSE & "!"
+
+ASUM3 = LEN(A2)
+A2 = FALSE & "! "

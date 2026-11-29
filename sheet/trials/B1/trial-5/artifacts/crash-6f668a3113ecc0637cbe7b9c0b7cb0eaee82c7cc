@@ -1,0 +1,8 @@
+#sheet v1
+Q1 = 1
+AF2=  "two"
+HC2 = 2.75
+C2 = -1.5e1
+T13 = TRUE
+B1 = +OUNT(A2:ASUMC13)
+B2 = COUNT(5, "x", 6)

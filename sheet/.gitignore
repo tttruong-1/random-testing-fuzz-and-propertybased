@@ -1,5 +1,0 @@
-*.profraw
-*.profdata
-crash-*
-timeout-*
-oom-*

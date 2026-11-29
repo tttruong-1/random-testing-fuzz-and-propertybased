@@ -1,0 +1,4 @@
+#sheet v1
+# Rangÿÿÿÿay cover undefined cells.JA1 = AVERAGE(Dÿÿÿÿÿÿÿÿÿÿ1:D5)
+A2 =+ MIN(D1:D5)
+AD2= SD(MU1: may D5, 4)

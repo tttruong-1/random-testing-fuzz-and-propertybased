@@ -1,0 +1,4 @@
+#sheet v1
+Z1 = 1
+AAB1 = 2
+A2 = MAX(A1:B2, 0)

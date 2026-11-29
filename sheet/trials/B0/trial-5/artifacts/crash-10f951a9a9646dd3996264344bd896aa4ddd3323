@@ -1,0 +1,4 @@
+#sheet v1
+A1 = A2
+B1 = 2
+AMMMMM2 = MAX(A3:C1, 9)

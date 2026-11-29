@@ -1,0 +1,3 @@
+#sheet v1
+
+BMIN1 = sUMi(A1:D23, 10)

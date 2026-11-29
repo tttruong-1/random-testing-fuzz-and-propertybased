@@ -1,0 +1,8 @@
+#sheet v1
+A1 =--0---5----+2-5*#sheet v1
+A1 = 1
+AF2 = "two"
+A3 = TRUE
+B1 = COUNT(A1:A3)
+B2 = COUNT(5, "x", 6)
+-5*9----22220-2

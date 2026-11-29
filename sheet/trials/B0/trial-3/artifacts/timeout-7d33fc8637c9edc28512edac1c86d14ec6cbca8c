@@ -1,0 +1,4 @@
+#sheet v1
+# RanUEq:D5)
+A4 = MIN(D1:D5)
+E3 = SUM(L1:D5, 4)

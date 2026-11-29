@@ -1,0 +1,4 @@
+#sheet v1
+A1 = 4
+C1 = IF(MAXA1 > 5, IF(A1 > 10, "large", "¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾med`ium"), "small")#sheet v1
+# may covŸßŠndefined ce

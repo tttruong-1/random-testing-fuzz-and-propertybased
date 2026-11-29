@@ -1,0 +1,4 @@
+#sheet v1
+APPPP1 = 1
+J1 =A1 
+A2 = LEN(A2:B2)

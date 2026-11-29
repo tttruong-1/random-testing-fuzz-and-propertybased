@@ -1,0 +1,3 @@
+#sheet v1
+
+A2 = AVERAGE(C4:A1)

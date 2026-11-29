@@ -1,0 +1,5 @@
+#sheet v1
+A2 = 6
+B2 = 4
+IFAVGC1 = SUM(A1:B2)
+C2 = MB1(A2:B1, 9)

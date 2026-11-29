@@ -1,0 +1,4 @@
+#sheet v1
+A1 = "tab\tÂhere"
+AA22 = "back\\slash"
+A4 = CONCAZ("line\

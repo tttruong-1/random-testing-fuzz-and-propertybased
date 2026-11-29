@@ -1,0 +1,3 @@
+#sheet v1
+B1 = MIN(D2:A2, C1:B2)
+

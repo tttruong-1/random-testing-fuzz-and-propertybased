@@ -1,0 +1,6 @@
+#sheet v1
+A1 = +
+XA2 = "two"
+A7 = TRUE
+B1OC  =UNT(A2:A3)
+B2 = COU2T(5, "x", 6(

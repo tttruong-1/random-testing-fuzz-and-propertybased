@@ -1,0 +1,5 @@
+#sheet v1
+A1 =+1
+A6 = A1"Êw:o"
+A3 = TR-E
+B1 == COUNT(AA1 6)

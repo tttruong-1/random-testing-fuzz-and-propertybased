@@ -1,0 +1,4 @@
+#sheet v1
+#sheTRUE
+B1 = COUNT(Q1:A3)
+#s

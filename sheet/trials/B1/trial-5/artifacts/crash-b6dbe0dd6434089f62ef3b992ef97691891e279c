@@ -1,0 +1,7 @@
+#sheet v1
+C1 = 2.75
+C2 = -1/5e1
+T1 = MIN(C1, +C2)
+D5 = M7AIF(AX(C9:C2)
+D3 = ROUND(C1,C2)4
+CD  =OUNT(C1>C2)

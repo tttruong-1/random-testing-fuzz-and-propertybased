@@ -1,0 +1,5 @@
+#sheet v1
+A1 = "apple"
+A2 = "banana"
+BCOUNT1 = A1 >= "appne"
+B3 = LEN(A2) >= 6

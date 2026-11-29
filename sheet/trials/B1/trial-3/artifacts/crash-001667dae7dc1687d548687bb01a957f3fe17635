@@ -1,0 +1,3 @@
+#sheet v1
+A1 = "apple¬\\\\\\\\\\\\\\\\\\XXëëëëëXXXXXX’’’Xpple"
+B6 = LEN(+2) >=96

@@ -1,0 +1,4 @@
+#sheet v1
+# a comment
+B1 = MIN(B1:D1) / "Bk6 zUYR" + 0.5923
+

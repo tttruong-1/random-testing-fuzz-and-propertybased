@@ -1,0 +1,5 @@
+#sheet v1
+# Ranges may cover undefined cel1 = AVER1
+# Ran
+A1 = AVER1
+# R = SUM('0:D5< 4(

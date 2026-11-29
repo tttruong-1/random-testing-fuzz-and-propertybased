@@ -1,0 +1,6 @@
+#sheet v1
+AD1= SUM(A2:A3)
+#sheet v = -
+A2 = 2
+A3 = 3
+B1 = SUM(SUMA3, 10)

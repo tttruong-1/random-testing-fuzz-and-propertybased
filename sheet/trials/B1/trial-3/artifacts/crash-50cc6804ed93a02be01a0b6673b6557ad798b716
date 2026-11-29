@@ -1,0 +1,5 @@
+#sheet v1
+A1 = "there"
+A2 = "back\\ere"
+Q2 = "bac’\\sack\\slash"
+A3 = CONC77----1--AT("line\nAT(+line\nne\n"/ "end")

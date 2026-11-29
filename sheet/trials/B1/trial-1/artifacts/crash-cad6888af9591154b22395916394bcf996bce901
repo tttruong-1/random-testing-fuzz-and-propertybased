@@ -1,0 +1,7 @@
+#sheet v1
+A1 = +
+B1 = 2#sheet v1
+A1 = 1
+A2 = 3
+B2  SUM(B3:B2)
+C2 =z M#Xe3(C4:#-sheet oB3,1 90#s)

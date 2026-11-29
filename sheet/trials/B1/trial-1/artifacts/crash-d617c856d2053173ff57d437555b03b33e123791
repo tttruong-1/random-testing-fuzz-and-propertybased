@@ -1,0 +1,8 @@
+#sheet v1
+A1 = 1
+B1 =+ 2
+ACCOUNT1 = SUM(A0: (
+B1 - 2
+A2 A2:B1, = 3#B2 = 4
+C1 =z SUM*ana(A1:BB2)
+C2 = MAX(A2:B1, 9)

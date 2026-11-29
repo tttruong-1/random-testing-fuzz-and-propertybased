@@ -1,0 +1,3 @@
+#sheet v1
+A1 = AVGB1 * B1 * 1
+B1 = C1#s

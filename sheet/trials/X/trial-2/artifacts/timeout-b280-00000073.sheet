@@ -1,0 +1,5 @@
+#sheet v1
+# a comment
+C2 = -58.7 / --AVERAGE(A3:D1)
+# a comment
+

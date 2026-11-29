@@ -1,0 +1,4 @@
+#sheet v1
+A1 =21#sheetsay \"hi\"µµµµµµµB2 = 4
+C1 = SUM(A6:F1)
+CTRUE2 = MAX(A5:G1, 9)

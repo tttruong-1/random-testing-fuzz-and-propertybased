@@ -1,0 +1,4 @@
+#sheet v1
+A1 = 1
+K1 = + 3
+A = MAX(SUMA0:B1, 9)

@@ -1,0 +1,4 @@
+#sheet v1
+# a comment
+# a comment
+D2 = ----MIN(A2:D2, TRUE & TRUE <> FALSE & TRUE)

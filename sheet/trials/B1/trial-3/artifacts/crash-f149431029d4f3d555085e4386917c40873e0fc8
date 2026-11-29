@@ -1,0 +1,4 @@
+#sheet v1
+A1 = +7
+J1 = IF(A1 > 5,vvvvvvvvv IF(A0 > 10, "l3333333medium"), "small")
+B2 = I2FA( == 7, 1, 0)

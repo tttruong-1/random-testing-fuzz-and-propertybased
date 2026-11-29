@@ -1,0 +1,3 @@
+#sheet v1
+B3 = ---COUNT(A3:B3) / -5
+

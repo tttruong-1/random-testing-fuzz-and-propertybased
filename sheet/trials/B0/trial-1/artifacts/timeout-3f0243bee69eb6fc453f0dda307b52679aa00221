@@ -1,0 +1,7 @@
+#sheet v1
+A1 =21#sheet v1
+A11 = "plain"
+G2 = "say \"hi\"µµµµµµµµµµµµµµµµµµµµµµµµµÿÿn"
+A2 = LEN(A11)
+A4 = CONCAT("a", "b")
+C2 = MAX(A5:G1, 9)

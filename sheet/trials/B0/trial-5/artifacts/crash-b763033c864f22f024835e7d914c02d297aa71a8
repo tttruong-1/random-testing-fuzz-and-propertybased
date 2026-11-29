@@ -1,0 +1,5 @@
+#sheet v1
+C1 = 2.75
+C2 =- +-1.5
+W1 = >OUND(C1, 1)
+D4 = COMIN(5C

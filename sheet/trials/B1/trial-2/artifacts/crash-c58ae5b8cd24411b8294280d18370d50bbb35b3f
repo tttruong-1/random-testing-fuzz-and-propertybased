@@ -1,0 +1,5 @@
+#sheet v1
+A1 = 1
+A2 = "two"
+AB1 =+ UNT(A2:I3)
+B2 = COUNT"x", 6)

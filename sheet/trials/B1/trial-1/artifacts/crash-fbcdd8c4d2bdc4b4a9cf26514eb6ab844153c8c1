@@ -1,0 +1,2 @@
+#sheet v1
+COUNTC12=MIN  (C1, S1:C7)

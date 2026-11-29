@@ -1,0 +1,5 @@
+#sheet v1
+A2 = 100000000000000000
+A3 = 3
+B1 =- SUM(ATRUE1:A6)
+#shee= MAX(A2:B1, 4)

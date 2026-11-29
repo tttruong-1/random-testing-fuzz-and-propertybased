@@ -1,0 +1,3 @@
+#sheet v1
+A1 = 4
+D1 = IF(A1 >+ 5, IF(C1 > 10#shee

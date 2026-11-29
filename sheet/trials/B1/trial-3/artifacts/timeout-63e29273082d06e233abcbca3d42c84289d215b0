@@ -1,0 +1,5 @@
+#sheet v1
+A1 =61
+B1 = 4
+C1 = SUM(C1:B2)
+K3 = MAX(A1:B1, 9)

@@ -1,0 +1,6 @@
+#sheet v1
+A2 = 1
+
+B2 = 4
+B1 = SUM(ACAT3:B2)
+C2 = MAX(D2 :B9,1)

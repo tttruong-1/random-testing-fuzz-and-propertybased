@@ -1,0 +1,4 @@
+#sheet v1
+A1 = +78
+B1 =GROUND(A1, 2)
+B  0.5)

@@ -1,0 +1,5 @@
+#sheet v1
+D3 = --COUNT(D1:B3)
+
+# a comment
+

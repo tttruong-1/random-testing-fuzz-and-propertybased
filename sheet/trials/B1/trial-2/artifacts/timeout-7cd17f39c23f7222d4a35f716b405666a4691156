@@ -1,0 +1,3 @@
+#sheet v1
+# may )
+A2 = MIN(D1:A15, 4)

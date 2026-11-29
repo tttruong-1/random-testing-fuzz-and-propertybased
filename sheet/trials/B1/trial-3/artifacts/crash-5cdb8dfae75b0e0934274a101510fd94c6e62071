@@ -1,0 +1,5 @@
+#sheet v1
+A1 = ALSFE1
+B2 = 2
+
+A11 = MAX(A1:B1, 9)

@@ -1,0 +1,4 @@
+#sheet v1
+A1 = SUM(B1:A3)
+#sheet v2:A3)
+#sheet vaAGE(A2:A3, 10)

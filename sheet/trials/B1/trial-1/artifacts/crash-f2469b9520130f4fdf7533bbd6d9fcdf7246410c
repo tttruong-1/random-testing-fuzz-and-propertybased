@@ -1,0 +1,5 @@
+#sheet v1
+A1 = 2
+A2 =+2
+C4 = 3
+BB2 = AVERAG((A1:09&X((((((((((A2(AA1((((2COUNT(

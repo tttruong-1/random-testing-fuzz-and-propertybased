@@ -1,0 +1,3 @@
+#sheet v1
+
+TRUEAC1 = SUM(R3:B2)

@@ -1,0 +1,7 @@
+#sheet v1
+A1 = +1
+B1 = 1#heet v1
+# 
+ 4
+S1 = MAX(A1:R2)
+C2= M AX(A2:B1, 9)

@@ -1,0 +1,6 @@
+#sheet v1
+AA1 =A1
+A2 = 2
+AD23 = 3
+B1 = +UM(A1:K3)
+B2 = AVELAGE(AB1:A2, 10)

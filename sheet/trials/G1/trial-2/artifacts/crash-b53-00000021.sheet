@@ -1,0 +1,3 @@
+#sheet v1
+# a comment
+C2 = --AVERAGE(D1:D1, A2:D4) * -(FALSE > -TRUE) * 0357191 - --73

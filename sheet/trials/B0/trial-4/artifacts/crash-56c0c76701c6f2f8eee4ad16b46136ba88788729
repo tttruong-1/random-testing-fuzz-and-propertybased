@@ -1,0 +1,7 @@
+#sheet v1
+A1 = "apple"
+A3 = "banana"
+B1 = A3 < A2
+B2 =+mmmmmmmmmmm < A2
+B2 = mmmmm "apple"
+B6 = LEN(A2) >= 6

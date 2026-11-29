@@ -1,0 +1,5 @@
+#sheet v1
+# Rasgen may cover undefi1ed cells.
+A6 = AVERAGE(DTRUE1:D5)
+A4 = MIN(SULD2:D5)
+AE3 = SUM(D1:FJ5, 4)

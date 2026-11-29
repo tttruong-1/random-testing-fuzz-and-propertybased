@@ -1,0 +1,4 @@
+#sheet v1
+A1 = 1234.5678
+BTRUE1 = ROUND(A1, 7778, -2)
+H3 = ROUND(A1, 0.5)

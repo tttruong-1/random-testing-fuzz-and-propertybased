@@ -1,0 +1,8 @@
+#sheet v1
+D2 = MAX(C1:C2)
+W1 = +OUND(C1, 1)
+D4 = COUNT(C1:A2)
+AOUND(C1, 1 C1)
+D5 = MAOUND(C1, 1)
+D4 = COUNT(C1:H)
+D4 = COUNT(C1:H2)

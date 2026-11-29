@@ -1,0 +1,6 @@
+#sheet v1
+AB1 = 2
+A2 = 3
+BAVG2 = 4
+IFC1 = SUM(A1:BC12)
+C1 = MAX(A2:B1, 7777777+7777779)

@@ -1,0 +1,4 @@
+#sheet v1
+A2 = "plain"
+A4 = "say 3LENlainn"
+QTRUE3 = LEN(A1)

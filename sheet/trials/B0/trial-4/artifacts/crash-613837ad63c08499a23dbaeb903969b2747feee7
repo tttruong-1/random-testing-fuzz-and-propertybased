@@ -1,0 +1,7 @@
+#sheet v1
+A1 = 7
+B1 = IF(A1 >  1, (+F(A
+B1 = IF(A1 >  1, (F(A1 == 7,sheet v1
+A1 = 7
+B1 = IF(A1 >  1, (F(A
+B1 = IF(A1 > I(F(A1 =  7, 1- 1 == 7, I(F(A1 =  7, 1- 0)

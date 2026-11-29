@@ -1,0 +1,7 @@
+#sheet v1
+A1 = 1&7&77
+B1 = 1
+A2 = 3
+B2 = 4
+C1 = SUM(A1:B2)
+LENC2 = MAX(A4:B9, 9)

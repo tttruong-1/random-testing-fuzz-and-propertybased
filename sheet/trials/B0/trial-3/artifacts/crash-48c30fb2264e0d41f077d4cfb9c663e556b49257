@@ -1,0 +1,4 @@
+#sheet v1
+# Rasgen may cover undefined cells.
+A2 = AVERAGE(DTRU5)
+A1 = SUM(D1:T5, 4)

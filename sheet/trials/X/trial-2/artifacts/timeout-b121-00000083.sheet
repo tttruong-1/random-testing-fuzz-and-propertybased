@@ -1,0 +1,3 @@
+#sheet v1
+# a comment
+C4 = AVERAGE(B2:B3, D4:B3)

@@ -1,0 +1,3 @@
+#sheet v1
+RALH1 = ----J80 * (-----TRUE + 9.87 / FALSE <> -Z2 + S3998 / -AVERAGE(S6:G6)) + -FALSE & -MAX()
+# a comment

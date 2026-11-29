@@ -1,0 +1,4 @@
+#sheet v1
+A1 = 2.5
+A2 = "total: " &N(I1)
+SUMA4 = FALSE & "!"

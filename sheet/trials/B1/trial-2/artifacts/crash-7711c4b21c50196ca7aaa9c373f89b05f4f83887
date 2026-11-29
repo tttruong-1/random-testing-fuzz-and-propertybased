@@ -1,0 +1,4 @@
+#sheet v1
+A1 = "apple"
+A2 = ""
+BB16 = LEN(AFALSE2) >= 3

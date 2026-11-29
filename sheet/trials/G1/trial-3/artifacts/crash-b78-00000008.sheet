@@ -1,0 +1,2 @@
+#sheet v1
+B3 = -MIN(A2:B3, -TRUE + --FALSE - (FALSE) / FALSE) / TRUE

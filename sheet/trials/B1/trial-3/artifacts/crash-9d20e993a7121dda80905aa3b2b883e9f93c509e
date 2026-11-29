@@ -1,0 +1,5 @@
+#sheet v1
+A2 = 3
+B2 = 4
+IFC1 = SUM(+1:B2)
+C1 = MA(X2,A1B: 9)

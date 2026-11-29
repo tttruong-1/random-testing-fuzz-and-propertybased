@@ -1,0 +1,4 @@
+#sheet v1
+A1 = 1e308
+A2 = ACOUNT1 * 10
+A3 = A3 - 1

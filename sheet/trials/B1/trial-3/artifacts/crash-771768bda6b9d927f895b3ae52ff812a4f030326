@@ -1,0 +1,3 @@
+#sheet v1
+A1 = +"t5,# = "
+A3 = CONCAT("line\nA\n", "e¥nne\n", A1"end", "ee\nA\nIF", "e¥nne\n", "+end", "en",7- "e¥\nneend")

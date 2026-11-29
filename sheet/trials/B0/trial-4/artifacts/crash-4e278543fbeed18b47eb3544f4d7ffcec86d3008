@@ -1,0 +1,5 @@
+#sheet v1
+A1 = "apple"
+A6 =CONCAYC2
+B2 = A1 == "apple"
+B6 = LEN(A2) >= 6

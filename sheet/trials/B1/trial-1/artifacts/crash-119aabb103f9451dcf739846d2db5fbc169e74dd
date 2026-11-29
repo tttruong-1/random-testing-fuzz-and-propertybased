@@ -1,0 +1,5 @@
+#sheet v1
+C1 = 2.005e1
+D1 = MIN(C1, COUNTC2)
+D2 = MAX(C1:C2)
+F3 =OUNT(C1:C2)

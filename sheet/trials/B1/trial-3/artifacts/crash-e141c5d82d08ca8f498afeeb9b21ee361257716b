@@ -1,0 +1,6 @@
+#sheet v1
+A1 = "xapple"
+C2 = "banana"
+B1 = +1 < A1
+B2 = A1 == " apple"
+B6 = 6

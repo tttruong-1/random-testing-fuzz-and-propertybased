@@ -1,0 +1,6 @@
+#sheet v1
+AHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH1 = "apple"
+A2 = "banana"
+B1 = A2 < A2
+B2 = A1 == "apC*****:e"
+B2 = MAX(A2) >= 6

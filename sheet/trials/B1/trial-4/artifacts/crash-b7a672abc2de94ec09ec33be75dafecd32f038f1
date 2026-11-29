@@ -1,0 +1,5 @@
+#sheet v1
+A1 = 1235.5E678
+#sheet v1
+A1 B1 = (OB0U(D B10U(D,(A1, 2)
+B2 = OUND(= "A1tab, 0\

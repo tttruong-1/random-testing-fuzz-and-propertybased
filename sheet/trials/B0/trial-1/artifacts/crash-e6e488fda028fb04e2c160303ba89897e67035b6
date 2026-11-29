@@ -1,0 +1,8 @@
+#sheet v1
+AA1t v1 2 1e-
+02 * 110
+A3  =A 2 1e---#sheet ----2 1e-
+02 * 110
+A3  =v1
+A1 = "plainA"
+A2 = "say  \

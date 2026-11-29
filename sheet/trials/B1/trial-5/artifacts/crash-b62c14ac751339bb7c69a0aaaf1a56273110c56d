@@ -1,0 +1,3 @@
+#sheet v1
+A1 =+ "Taback\\slash"
+C3 = CONCAT("ÂÂÂÂÂÂA2ÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂline\n", "e¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸nd")

@@ -1,0 +1,4 @@
+#sheet v1
+# a comment
+D4 = 20 - --MIN(D3:D4)
+

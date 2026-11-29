@@ -1,0 +1,4 @@
+#sheet v1
+A1 =56#sheet v1
+# D5, D178
+B1 = ROUNOID(AD(( (NMAXDO2UND( (-+1 (ND(( (ND:1A(D-A1 (D((

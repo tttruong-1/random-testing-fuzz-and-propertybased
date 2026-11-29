@@ -1,0 +1,4 @@
+#sheet v1
+A1 =SUMB1== 2
+
+A11 = MZAX(A1:B1, 9)
