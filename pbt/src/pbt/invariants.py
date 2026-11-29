@@ -17,4 +17,17 @@ def is_valid_toposort(
     nodes: Sequence[int], edges: Sequence[tuple[int, int]], order: Sequence[int]
 ) -> bool:
     """True if `order` is a topological order of the DAG (nodes, edges)."""
-    raise NotImplementedError("warm-up: write the properties of a topological order")
+
+    # check every node appears exactly once in the order
+    if len(order) != len(nodes) or set(order) != set(nodes):
+        return False
+
+    # save the position of each node in the order for quick lookup
+    positions = {node: index for index, node in enumerate(order)}
+
+    # check that every source appears before its target
+    for source, target in edges:
+        if positions[source] >= positions[target]:
+            return False
+        
+    return True

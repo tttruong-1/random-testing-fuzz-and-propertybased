@@ -18,4 +18,49 @@ from pbt.resolver import Problem, Solution
 
 def is_valid_solution(problem: Problem, solution: Solution) -> bool:
     """True if `solution` is a valid solution for `problem`."""
-    raise NotImplementedError("write the properties of a valid solution")
+
+    # condition 1: every chosen package version exists in the index
+    for package, version in solution.items():
+        if problem.release(package, version) is None:
+            return False
+
+    # condition 2: every root requirement is satisfied
+    for req in problem.root:
+        if req.package not in solution:
+            return False
+        if not req.allows(solution[req.package]):
+            return False
+
+    # condition 3: all dependencies of the chosen releases are satisfied
+    for package, version in solution.items():
+        release = problem.release(package, version)
+
+        if release is None:
+            return False
+
+        for requirement in release.requires:
+            if requirement.package not in solution:
+                return False
+            if not requirement.allows(solution[requirement.package]):
+                return False
+
+    # condition 4: every chosen package is needed 
+    left = [requirement.package for requirement in problem.root]
+    reachable = set()
+
+    while left:
+        package = left.pop()
+
+        if package in reachable:
+            continue
+
+        reachable.add(package)
+        release = problem.release(package, solution[package])
+
+        if release is None:
+            return False
+
+        for requirement in release.requires:
+            left.append(requirement.package)
+
+    return set(solution) == reachable
